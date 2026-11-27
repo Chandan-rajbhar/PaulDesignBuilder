@@ -1,0 +1,91 @@
+:root {
+  /* Brand Core Palette - Extracted from Stitch DESIGN.md */
+  --color-primary: #3F6B5A;
+  --color-primary-dark: #265343;
+  --color-primary-container: #3F6B5A;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #baead4;
+  --color-primary-fixed: #bdedd7;
+  --color-primary-fixed-dim: #a2d1bc;
+  --color-on-primary-fixed: #002116;
+  --color-on-primary-fixed-variant: #224f3f;
+
+  /* Secondary Architectural Timber & Warm Accents */
+  --color-secondary: #7b5733;
+  --color-secondary-timber: #A47C55;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fecea1;
+  --color-on-secondary-container: #795632;
+  --color-secondary-fixed: #ffdcbe;
+  --color-secondary-fixed-dim: #ecbe92;
+  --color-on-secondary-fixed: #2c1600;
+
+  /* Tertiary Natural Stone Slate */
+  --color-tertiary: #444c48;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #5c645f;
+  --color-on-tertiary-container: #d9e1db;
+  --color-tertiary-fixed: #dce4df;
+  --color-tertiary-fixed-dim: #c0c8c3;
+
+  /* Surface and Background Tiers (Limestone & Honed Stone) */
+  --color-surface: #f8f9ff;
+  --color-surface-dim: #d1daeb;
+  --color-surface-bright: #f8f9ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #eff4ff;
+  --color-surface-container: #e5eeff;
+  --color-surface-container-high: #e0e9f9;
+  --color-surface-container-highest: #dae3f4;
+  --color-background: #f8f9ff;
+  --color-background-canvas: linear-gradient(180deg, #F8F9FF 0%, #F4F1EA 100%);
+
+  /* Text & Structural Neutrals */
+  --color-on-surface: #131c28;
+  --color-on-surface-variant: #414944;
+  --color-inverse-surface: #28313d;
+  --color-inverse-on-surface: #eaf1ff;
+  --color-outline: #717974;
+  --color-outline-variant: #c0c8c3;
+  --color-border-delicate: #e2e0d8;
+
+  /* Semantic Feedback */
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Elevation Shadows */
+  --shadow-sm: 0 1px 3px rgba(19, 28, 40, 0.05), 0 1px 2px rgba(19, 28, 40, 0.03);
+  --shadow-md: 0 4px 16px -2px rgba(19, 28, 40, 0.08), 0 2px 6px -1px rgba(19, 28, 40, 0.04);
+  --shadow-lg: 0 12px 32px -4px rgba(19, 28, 40, 0.12), 0 4px 12px -2px rgba(19, 28, 40, 0.06);
+  --shadow-modal: 0 -8px 32px rgba(27, 36, 48, 0.12);
+  --shadow-dock: 0 -4px 20px rgba(19, 28, 40, 0.06);
+
+  /* Corner Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-btn: 14px;
+  --radius-card: 16px;
+  --radius-xl: 20px;
+  --radius-sheet: 28px;
+  --radius-pill: 9999px;
+
+  /* Device & Frame Dimensions */
+  --device-frame-width: 393px;
+  --device-frame-height: 895px;
+  --device-corner-radius: 42px;
+  --screen-corner-radius: 28px;
+  --device-matte-color: #1a1e24;
+  --device-bezel-highlight: #2d333b;
+
+  /* Dynamic Safe Area Variables */
+  --safe-top: 0px;
+  --safe-bottom: 24px;
+  --tab-bar-height: 68px;
+}

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#f8f9ff;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container": "#e5eeff", "on-tertiary-container": "#d9e1db", "on-primary-fixed-variant": "#224f3f", "on-secondary-fixed-variant": "#60401e", "secondary": "#7b5733", "on-error-container": "#93000a", "tertiary": "#444c48", "on-secondary": "#ffffff", "inverse-surface": "#28313d", "background": "#f8f9ff", "tertiary-fixed": "#dce4df", "primary-fixed": "#bdedd7", "on-background": "#131c28", "primary-fixed-dim": "#a2d1bc", "on-secondary-fixed": "#2c1600", "surface-container-low": "#eff4ff", "on-primary-fixed": "#002116", "secondary-fixed-dim": "#ecbe92", "primary-container": "#3f6b5a", "on-error": "#ffffff", "on-tertiary-fixed": "#161d1a", "surface-bright": "#f8f9ff", "on-primary": "#ffffff", "surface-dim": "#d1daeb", "surface-variant": "#dae3f4", "on-tertiary-fixed-variant": "#414944", "surface-tint": "#3b6756", "secondary-fixed": "#ffdcbe", "error": "#ba1a1a", "outline-variant": "#c0c8c3", "on-primary-container": "#baead4", "outline": "#717974", "surface-container-high": "#e0e9f9", "on-surface": "#131c28", "surface-container-highest": "#dae3f4", "tertiary-fixed-dim": "#c0c8c3", "on-surface-variant": "#414944", "inverse-primary": "#a2d1bc", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "tertiary-container": "#5c645f", "primary": "#265343", "on-secondary-container": "#795632", "inverse-on-surface": "#eaf1ff", "on-tertiary": "#ffffff", "secondary-container": "#fecea1", "surface": "#f8f9ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter-tablet": "1.5rem", "gutter": "1rem", "margin-desktop": "3rem", "space-xl": "2rem", "space-sm": "0.5rem", "gutter-desktop": "2rem", "space-2xl": "3rem", "space-lg": "1.5rem", "space-md": "1rem", "margin-tablet": "2rem", "margin": "1rem", "space-xs": "0.25rem" }, fontFamily: { "body-md": ["Plus Jakarta Sans"], "display-hero": ["Playfair Display"], "title-md": ["Plus Jakarta Sans"], "caption": ["Plus Jakarta Sans"], "overline": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "display-hero-mobile": ["Playfair Display"], "headline-lg": ["Playfair Display"], "title-sm": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"] }, fontSize: { "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-hero": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "caption": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "overline": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "700" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "display-hero-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "title-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body-lg": ["15px", { "lineHeight": "22px", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="w-full h-6 px-gutter flex items-center justify-between text-on-surface select-none pt-1"><span class="font-label-md text-label-md font-semibold tracking-tight">11:30</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">signal_cellular_4_bar</span><span class="material-symbols-outlined text-[16px]">wifi</span><span class="material-symbols-outlined text-[16px]">battery_full</span></div></div><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[20px]">architecture</span></div><div><span class="font-title-sm text-title-sm block text-on-surface leading-tight">Paul Design Builders</span><span class="font-overline text-overline uppercase tracking-wider text-on-surface-variant block">Services</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full bg-surface pt-22 pb-28"><div class="flex flex-col w-full">
+<!-- Header Title & Direct Phone Access -->
+<section class="px-margin pt-space-sm pb-space-md">
+<div class="flex items-center justify-between gap-space-sm mb-space-xs">
+<span class="font-overline text-overline uppercase tracking-wider text-secondary">Expertise &amp; Craft</span>
+<a aria-label="Direct line to builder" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-primary hover:bg-surface-container transition-colors shadow-sm" href="tel:0000000000">
+<span class="material-symbols-outlined text-[16px]">phone_in_talk</span>
+<span class="font-label-md text-label-md font-semibold">Speak to Builder</span>
+</a>
+</div>
+<h1 class="font-display-hero-mobile text-display-hero-mobile text-on-surface">Our Services</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5 leading-relaxed">
+      Comprehensive architectural design, custom home building, and residential remodeling throughout Chicagoland.
+    </p>
+</section>
+<!-- Interactive Filter / Scope Pills -->
+<section class="px-margin pb-space-lg overflow-x-auto scrollbar-none flex gap-2">
+<button class="service-pill-btn active px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md transition-all shadow-sm shrink-0" data-filter="all">
+      All Services (5)
+    </button>
+<button class="service-pill-btn px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md transition-all shrink-0 hover:bg-surface-container" data-filter="design">
+      Architectural &amp; Plan
+    </button>
+<button class="service-pill-btn px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md transition-all shrink-0 hover:bg-surface-container" data-filter="build">
+      Ground-Up Builds
+    </button>
+<button class="service-pill-btn px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md transition-all shrink-0 hover:bg-surface-container" data-filter="renovate">
+      Renovations &amp; Remodels
+    </button>
+</section>
+<!-- Services Stack -->
+<section class="px-margin flex flex-col gap-space-lg" id="services-container">
+<!-- 1. Architectural Services -->
+<article class="service-card group rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col" data-category="design">
+<div class="relative w-full h-52 overflow-hidden">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Sunlit architectural drafting studio overlooking Chicago suburban garden, fine technical blueprints laid out on honed white oak drafting table with brass compass, vintage ruler, warm stone interior finishes and ambient morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0F8SAy6lnsjXwKJIzhX48i5lRbuak65AHKUYoE1bD5GBNHBpzS5YglWg4OooMt5WLPxy_1NIHbqJDrFpnCFnjnuA_GFAPgimPvtfuvmqZ6qfGf3b-DgTByRk_yvqkY1BfA1N52Q5st5t35K_uAa1FEuXuLZzLh6Yps9F_MnBw-lc1-ZSbAhl0LlddzlnO_iv31ce2wXgGvszVzA9wfKelm0Rur80WFyVLM_YHJUc4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full text-primary font-caption text-caption flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">architecture</span>
+<span>Phase 01 • Conceptual &amp; Permit</span>
+</div>
+</div>
+<div class="p-5 flex flex-col gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Architectural Services</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5 leading-relaxed">
+            Custom architectural drafting, structural planning, and permit-ready blueprints crafted for local zoning codes. We harmoniously merge historic neighborhood vernacular with modern residential ergonomics.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-caption text-caption">Municipal Zoning Approvals</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-caption text-caption">3D Spatial Modeling</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-caption text-caption">Structural Engineering</span>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">From blueprint to ground</span>
+<a class="inline-flex items-center gap-1 text-primary font-title-sm text-title-sm hover:text-primary-container transition-colors group-hover:translate-x-1 duration-200" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- 2. Construction Consulting -->
+<article class="service-card group rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col" data-category="design">
+<div class="relative w-full h-52 overflow-hidden">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Experienced master builder in crisp utility jacket discussing architectural plans with home owners inside high-end residential interior frame, natural midwestern sunlight streaming through raw timber studs, clean professional construction site." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzlQQNjrq5WgH4h6R9Qf7cZ58CLykRJesTJf-f-nXdzGDLYW9CW8dejDld7k7NyViY5iG2jH15IqbzrqLMtiw1-73babl4kDnvA20yeOAVJ_5dAB8flCoHI6lZal76oGG7ET4Ln2TX2WvAbMMZ1vnGk482C_aJcjSuPeRy-32t0xDqNhlQQML1Pyo9kdhGL5T_jTaRc9uD2D02Yf2t3_m0czk2bosP3gKty-cbnbCO"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full text-secondary font-caption text-caption flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">engineering</span>
+<span>Fiduciary Advisory</span>
+</div>
+</div>
+<div class="p-5 flex flex-col gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Construction Consulting</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5 leading-relaxed">
+            Owner representation, pre-construction feasibility studies, and expert project management. We safeguard your investment with unbiased oversight, cost audits, and meticulous site inspections.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant font-caption text-caption">Cost Optimization &amp; Bidding</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant font-caption text-caption">Owner Representation</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant font-caption text-caption">Zoning Code Review</span>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Independent Advocacy</span>
+<a class="inline-flex items-center gap-1 text-primary font-title-sm text-title-sm hover:text-primary-container transition-colors group-hover:translate-x-1 duration-200" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- 3. Custom-Built Homes -->
+<article class="service-card group rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col" data-category="build">
+<div class="relative w-full h-52 overflow-hidden">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Stunning exterior facade of modern prairie-style luxury custom residence in Chicagoland suburbs with hand-cut Indiana limestone, rich cedar overhangs, floor-to-ceiling glass windows, manicured lawn at golden hour twilight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWu_VRmS2QDVCYvxWOTLBMKtv35htm73Zc0NpNZ3En6oXVbv7w9wvmIaoefvilTHbS0hixN9ZG2MUaSVYEwm-qYx8ttmxVrkTH3B1l2i-v_Vs3KkMDa6ZsUznlh7TDpAqoVp12tZ4KpeH2INv-7rwmEWhaPIiU7PrXDUd2VuOFyb3u645JavpsByNGwmfNUiMgAckX1mEv-IbnX35mcILyNPdA-wqJMYYi5S9ahEkp"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full text-primary font-caption text-caption flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">home_work</span>
+<span>Signature Ground-Up</span>
+</div>
+</div>
+<div class="p-5 flex flex-col gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Custom-Built Homes</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5 leading-relaxed">
+            End-to-end luxury custom residential builds tailored from foundation to finish. We engineer legacy homes built for generational longevity, sustainable energy efficiency, and singular beauty.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-caption text-caption">Artisanal Masonry &amp; Framing</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-caption text-caption">Net-Zero High Performance</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-caption text-caption">Turnkey Delivery</span>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Turnkey Ground-Up</span>
+<a class="inline-flex items-center gap-1 text-primary font-title-sm text-title-sm hover:text-primary-container transition-colors group-hover:translate-x-1 duration-200" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- 4. Home Renovations -->
+<article class="service-card group rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col" data-category="renovate">
+<div class="relative w-full h-52 overflow-hidden">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Interior transformation of historic Chicago North Shore residence, restored oak coffered ceilings, restored masonry fireplace, open-concept transitional living room with warm linen furniture and curated lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEUlCeSAXRNi6U4qufEUMYQDgfrU-OHaUw8zyygC5_wzHxM9Lrfubff70J9-NjR3GblorC_ktlIxcOvhXsNswx-e-uaTXND0MRNF1f8osD99QFWo3t6sfT8IVaqcmFADLg60kZX737ga_s5ilpH0z0ShJNvYEu8TGLwHj8NPC6QoHzMtyPoxCCraTaeGiw_rC9NBcTN_Pxf_vfiMC44OeZKpbZJnT4IXRvwDHkz-U6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full text-secondary font-caption text-caption flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">handyman</span>
+<span>Historic &amp; Structural</span>
+</div>
+</div>
+<div class="p-5 flex flex-col gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Home Renovations</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5 leading-relaxed">
+            Whole-home historic restorations, modern updates, and structural transformations. We breathe fresh vitality into cherished estates while respecting authentic historical character.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant font-caption text-caption">Historic Preservation</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant font-caption text-caption">Full Envelope Upgrades</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant font-caption text-caption">Load-Bearing Reconfigurations</span>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Heritage Revival</span>
+<a class="inline-flex items-center gap-1 text-primary font-title-sm text-title-sm hover:text-primary-container transition-colors group-hover:translate-x-1 duration-200" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- 5. Home Remodeling -->
+<article class="service-card group rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col" data-category="renovate">
+<div class="relative w-full h-52 overflow-hidden">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Luxury custom residential kitchen remodel with custom olive-sage cabinetry, Taj Mahal quartzite waterfall island, brushed brass fixtures, integrated subtle warm LED cove lighting, warm limestone flooring." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-PGKTHhz36EIq9OWlBz_z7G7kwpgJ9r-V_ILP4jIcvooTc5yaOkjnvb4vwtCyBzpEXsz-91jQElyloxILAA_WK6PxpPkJg8NUPR_RayGE84dacIeM7FAH9MiOoKyR4ZyPp63aL7vzzO2v70CKZzRJ9VJJJerjNePXGXNLKmajgwjm0dUuSVx2maKPp7ODmCjiZ4MkhayCVJWabQWCZdil8v_gOdGSBqI3InkIND_r"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full text-primary font-caption text-caption flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">countertops</span>
+<span>Bespoke Spaces</span>
+</div>
+</div>
+<div class="p-5 flex flex-col gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Home Remodeling</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5 leading-relaxed">
+            High-end kitchen overhauls, spa bathrooms, basement buildouts, and home additions. Every millwork detail, stone slab, and fixture is curated to enrich your everyday domestic rituals.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-caption text-caption">Chef's Kitchens</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-caption text-caption">Spa Primary Suites</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-caption text-caption">Second-Story Additions</span>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Detailed Finishes</span>
+<a class="inline-flex items-center gap-1 text-primary font-title-sm text-title-sm hover:text-primary-container transition-colors group-hover:translate-x-1 duration-200" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</section>
+<!-- Principal Builder Trust Badge -->
+<section class="px-margin pt-space-xl">
+<div class="p-4 rounded-xl bg-surface-container-low flex items-center gap-space-md shadow-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Chicagoland Master Guild Guarantee</span>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">Licensed, fully bonded, and insured with 25+ years of Midwestern residential excellence.</span>
+</div>
+</div>
+</section>
+<!-- Consultation Call To Action Card -->
+<section class="px-margin pt-space-lg pb-space-xl">
+<div class="rounded-2xl bg-inverse-surface text-inverse-on-surface p-6 shadow-md relative overflow-hidden flex flex-col gap-space-md">
+<!-- Subtle Architectural Accent Grid Pattern -->
+<div class="absolute -right-8 -top-8 w-40 h-40 opacity-10 pointer-events-none">
+<svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 100 100">
+<line x1="0" x2="100" y1="20" y2="20"></line>
+<line x1="0" x2="100" y1="40" y2="40"></line>
+<line x1="0" x2="100" y1="60" y2="60"></line>
+<line x1="0" x2="100" y1="80" y2="80"></line>
+<line x1="20" x2="20" y1="0" y2="100"></line>
+<line x1="40" x2="40" y1="0" y2="100"></line>
+<line x1="60" x2="60" y1="0" y2="100"></line>
+<line x1="80" x2="80" y1="0" y2="100"></line>
+</svg>
+</div>
+<div class="relative z-10">
+<span class="font-overline text-overline uppercase tracking-wider text-secondary-fixed-dim block mb-1">Let's Build Together</span>
+<h2 class="font-headline-md text-headline-md text-surface-container-lowest">Have a specific project in mind?</h2>
+<p class="font-body-md text-body-md text-surface-variant mt-2 leading-relaxed">
+          Speak with our principal builder for a complimentary consultation. We review lot surveys, scope feasibility, and preliminary budgets.
+        </p>
+</div>
+<div class="relative z-10 flex flex-col gap-2.5 pt-1">
+<button class="w-full h-12 px-6 rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container transition-all flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(38,83,67,0.35)]" id="open-consultation-modal">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+<span>Request a Free Consultation</span>
+</button>
+<a class="w-full h-12 px-6 rounded-xl bg-surface-container-lowest/10 hover:bg-surface-container-lowest/15 text-surface-container-lowest font-title-sm text-title-sm font-medium transition-colors flex items-center justify-center gap-2 backdrop-blur-sm" href="tel:0000000000">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span>Call (000) 000-0000</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Interactive Client-side Script for Filtering & Toast Feedback -->
+<script>
+    (function initServicesInteractions() {
+      const pills = document.querySelectorAll('.service-pill-btn');
+      const cards = document.querySelectorAll('.service-card');
+
+      pills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          pills.forEach(p => {
+            p.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+            p.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+          });
+          pill.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+          pill.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+
+          const filter = pill.getAttribute('data-filter');
+          cards.forEach(card => {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      const consultBtn = document.getElementById('open-consultation-modal');
+      if (consultBtn) {
+        consultBtn.addEventListener('click', () => {
+          const originalText = consultBtn.innerHTML;
+          consultBtn.innerHTML = `
+            <span class="material-symbols-outlined animate-spin text-[20px]">sync</span>
+            <span>Connecting with Studio...</span>
+          `;
+          setTimeout(() => {
+            consultBtn.innerHTML = `
+              <span class="material-symbols-outlined text-[20px]">check_circle</span>
+              <span>Consultation Desk Notified</span>
+            `;
+            setTimeout(() => {
+              consultBtn.innerHTML = originalText;
+            }, 3000);
+          }, 600);
+        });
+      }
+    })();
+  </script>
+</div></main><div class="fixed bottom-0 w-full z-50 pointer-events-none pb-safe"><div class="px-margin pb-3 pointer-events-auto"><nav class="bg-surface-container-lowest/90 backdrop-blur-xl rounded-full px-space-xs py-space-xs flex items-center justify-between shadow-[0_8px_32px_-4px_rgba(19,28,40,0.08),0_2px_8px_-2px_rgba(19,28,40,0.04)]" data-active-classes="text-primary font-semibold"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">cottage</span><span class="font-caption text-caption mt-0.5">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 transition-colors text-primary font-semibold" data-path="services" href="#"><span class="material-symbols-outlined text-[22px]">design_services</span><span class="font-caption text-caption mt-0.5">Services</span></a><div class="px-1 flex items-center justify-center"><button aria-label="Start New Project Consultation" class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-[0_4px_16px_rgba(63,107,90,0.30)] hover:opacity-95 transition-opacity"><span class="material-symbols-outlined text-[24px]">auto_awesome</span></button></div><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="portfolio" href="#"><span class="material-symbols-outlined text-[22px]">apartment</span><span class="font-caption text-caption mt-0.5">Portfolio</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="more" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-caption text-caption mt-0.5">More</span></a></nav></div><div class="w-full flex justify-center pb-2 pt-1"><div class="w-32 h-1 bg-on-surface/40 rounded-full"></div></div></div></body></html>

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-surface": "#28313d", "tertiary-container": "#5c645f", "outline-variant": "#c0c8c3", "secondary-fixed-dim": "#ecbe92", "primary-fixed-dim": "#a2d1bc", "surface-container-lowest": "#ffffff", "surface-container-highest": "#dae3f4", "on-surface": "#131c28", "secondary-fixed": "#ffdcbe", "on-primary-container": "#baead4", "surface-container": "#e5eeff", "surface-bright": "#f8f9ff", "on-tertiary-container": "#d9e1db", "surface-container-low": "#eff4ff", "inverse-primary": "#a2d1bc", "on-surface-variant": "#414944", "tertiary-fixed-dim": "#c0c8c3", "primary-fixed": "#bdedd7", "on-secondary-fixed-variant": "#60401e", "on-secondary-fixed": "#2c1600", "on-primary-fixed": "#002116", "on-primary": "#ffffff", "on-tertiary": "#ffffff", "error": "#ba1a1a", "on-tertiary-fixed-variant": "#414944", "surface-tint": "#3b6756", "outline": "#717974", "surface-container-high": "#e0e9f9", "on-secondary": "#ffffff", "tertiary": "#444c48", "surface": "#f8f9ff", "on-error": "#ffffff", "surface-variant": "#dae3f4", "primary-container": "#3f6b5a", "background": "#f8f9ff", "error-container": "#ffdad6", "secondary-container": "#fecea1", "tertiary-fixed": "#dce4df", "surface-dim": "#d1daeb", "on-primary-fixed-variant": "#224f3f", "on-secondary-container": "#795632", "primary": "#265343", "secondary": "#7b5733", "on-tertiary-fixed": "#161d1a", "on-error-container": "#93000a", "inverse-on-surface": "#eaf1ff", "on-background": "#131c28" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin-tablet": "2rem", "space-sm": "0.5rem", "space-2xl": "3rem", "space-xl": "2rem", "space-xs": "0.25rem", "gutter-desktop": "2rem", "margin": "1rem", "margin-desktop": "3rem", "space-md": "1rem", "gutter-tablet": "1.5rem", "gutter": "1rem", "space-lg": "1.5rem" }, fontFamily: { "body-lg": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "title-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "display-hero-mobile": ["Playfair Display"], "overline": ["Plus Jakarta Sans"], "headline-lg": ["Playfair Display"], "display-hero": ["Playfair Display"], "title-md": ["Plus Jakarta Sans"], "caption": ["Plus Jakarta Sans"] }, fontSize: { "body-lg": ["15px", { lineHeight: "22px", fontWeight: "400" }], "headline-md": ["20px", { lineHeight: "28px", fontWeight: "600" }], "title-sm": ["16px", { lineHeight: "24px", fontWeight: "600" }], "label-md": ["13px", { lineHeight: "18px", fontWeight: "500" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "display-hero-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "600" }], "overline": ["11px", { lineHeight: "14px", letterSpacing: "0.06em", fontWeight: "700" }], "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "display-hero": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "600" }], "title-md": ["18px", { lineHeight: "26px", fontWeight: "600" }], "caption": ["12px", { lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "500" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen antialiased"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-sm flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go Back" class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary rounded-full transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[22px]">arrow_back</span></button><h1 class="font-headline-md text-headline-md text-on-surface tracking-tight truncate max-w-[210px]">Project Detail</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Share" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface rounded-full transition-colors"><span class="material-symbols-outlined text-[20px]">share</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0 mr-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface px-margin pb-space-2xl pb-safe"><div class="flex flex-col w-full pb-10">
+<!-- Immersive Architectural Hero Section -->
+<div class="relative w-full rounded-2xl overflow-hidden shadow-md bg-surface-container-low mb-space-lg">
+<!-- Hero Image Placeholder -->
+<div class="w-full h-80 bg-cover bg-center relative" data-alt="Stunning dusk photograph of the Naperville Modern Craftsman luxury residence with glowing warm interior lights, heavy exposed timber gables, honed stone facade, manicured Midwestern landscaping, and a soft ambient twilight sky reflecting off expansive architectural glazing." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBD2u_pbizqRNDOa4RDBu6G70nAZViZEGtVTtOTQyV9KkHNC3Grwz4rymEuqiq6yc443gH7JFUXuvTNIpGBhbl7jhYREuZfBaRqSDHbJiMOR6eYU59-Fy6wrCxsxkzQey3gQrSM0UXsceaxg0I6imipU0CMWBBCVT7vAG6bEANKKXZ8Coz7GPCSywsMX_40GMiMlEVjZfC4LWtVy4ET8Y5Vjn2axAJOckCpP1PvurrH')">
+<!-- Gradient Scrim for Readability & Tactility -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/30 to-transparent"></div>
+<!-- Overlaid Top Micro Controls -->
+<div class="absolute top-space-md inset-x-space-md flex items-center justify-between pointer-events-auto">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary font-label-md text-label-md shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+          Completed 2024
+        </span>
+<button aria-label="Bookmark Project" class="w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+</div>
+<!-- Overlaid Hero Details -->
+<div class="absolute bottom-0 inset-x-0 p-space-md flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-caption uppercase tracking-wider font-semibold">
+            Custom Build
+          </span>
+<span class="text-surface-container-lowest/90 font-caption text-caption flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+            Bespoke Architecture
+          </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-surface-container-lowest leading-tight">
+          Naperville Modern Craftsman
+        </h1>
+<div class="flex items-center gap-1.5 text-surface-container-high font-body-md text-label-md">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">pin_drop</span>
+<span>Naperville, IL • 4,850 sq ft</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Segmented Tab Navigation -->
+<div class="w-full bg-surface-container-low p-1.5 rounded-full flex items-center justify-between mb-space-lg shadow-sm">
+<button class="flex-1 py-2 rounded-full font-label-md text-label-md text-center bg-primary text-on-primary shadow-sm transition-all" id="tab-overview" onclick="switchTab('overview')">
+      Overview
+    </button>
+<button class="flex-1 py-2 rounded-full font-label-md text-label-md text-center text-on-surface-variant hover:text-on-surface transition-all" id="tab-gallery" onclick="switchTab('gallery')">
+      Gallery
+    </button>
+<button class="flex-1 py-2 rounded-full font-label-md text-label-md text-center text-on-surface-variant hover:text-on-surface transition-all" id="tab-details" onclick="switchTab('details')">
+      Details
+    </button>
+</div>
+<!-- SECTION 1: OVERVIEW TAB CONTENT -->
+<div class="flex flex-col gap-space-lg" id="content-overview">
+<!-- Architectural Summary -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[20px]">architecture</span>
+<span class="uppercase tracking-wider font-semibold">Architectural Vision</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Turnkey ground-up residence blending authentic Midwestern timber detailing with high-performance envelope engineering. Designed to welcome natural morning light across artisanal white oak surfaces while offering intimate courtyard privacy.
+      </p>
+</div>
+<!-- Quick Specs Matrix Grid -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">bed</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-caption text-caption text-on-surface-variant">Bedrooms</span>
+<span class="font-title-sm text-title-sm text-on-surface truncate">5 En-Suite</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">bathtub</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-caption text-caption text-on-surface-variant">Bathrooms</span>
+<span class="font-title-sm text-title-sm text-on-surface truncate">5.5 Stone Baths</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[22px]">hourglass_top</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-caption text-caption text-on-surface-variant">Build Duration</span>
+<span class="font-title-sm text-title-sm text-on-surface truncate">14 Months</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[22px]">villa</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-caption text-caption text-on-surface-variant">Style</span>
+<span class="font-title-sm text-title-sm text-on-surface truncate">Prairie Craftsman</span>
+</div>
+</div>
+</div>
+<!-- 3D Walkthrough Interactive Teaser Button -->
+<div class="relative overflow-hidden bg-gradient-to-r from-primary to-primary-container p-space-md rounded-2xl shadow-md text-on-primary flex items-center justify-between">
+<div class="flex flex-col gap-1 z-10 max-w-[70%]">
+<span class="inline-flex items-center gap-1 font-label-md text-caption uppercase tracking-wider text-on-primary-container">
+<span class="material-symbols-outlined text-[16px]">view_in_ar</span>
+          Interactive Experience
+        </span>
+<h2 class="font-title-md text-title-md text-on-primary">Virtual Matterport 3D Tour</h2>
+<p class="font-body-md text-caption text-on-primary-container line-clamp-1">Explore all 4,850 sq ft room by room in full 360°</p>
+</div>
+<button aria-label="Start 3D Tour" class="relative z-10 w-12 h-12 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-lg active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[26px]">360</span>
+</button>
+<div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-surface-container-lowest/10 pointer-events-none"></div>
+</div>
+</div>
+<!-- SECTION 2: DETAILS SECTION (4 Structured Cards) -->
+<div class="flex flex-col gap-space-sm mt-space-xl">
+<div class="flex items-center justify-between mb-1">
+<h2 class="font-headline-md text-headline-md text-on-surface">Architectural Case Notes</h2>
+<span class="text-primary font-label-md text-label-md">Phase 01–04</span>
+</div>
+<!-- 1. Design Goals -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">lightbulb</span>
+<span class="uppercase tracking-wider font-semibold">01 • Design Goals</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Harmonize with lot slope &amp; maximize daylight</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Strategically orienting living wings to capture southern sun exposure throughout brisk Chicago winters while stepped foundation terracing mirrors natural grade.
+      </p>
+</div>
+<!-- 2. Challenge -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+<span class="uppercase tracking-wider font-semibold">02 • Challenge</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Municipal retention &amp; conservation easement</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Preserving delicate wetlands buffer at rear perimeter without compromising footprint square footage or foundation drainage integrity under local environmental codes.
+      </p>
+</div>
+<!-- 3. Solution -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">build_circle</span>
+<span class="uppercase tracking-wider font-semibold">03 • Engineering Solution</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Permeable pavers &amp; subterranean cistern</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Implemented a zero-runoff hardscape network, 6,000-gallon concealed cistern, and a cantilevered Douglas fir timber frame floating gracefully above the landscape buffer.
+      </p>
+</div>
+<!-- 4. Outcome -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-primary-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="uppercase tracking-wider font-semibold">04 • Final Outcome</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Net-zero ready envelope with timeless presence</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        HEPA-filtered geothermal comfort paired with an exterior certified to weather 100+ Midwestern seasons with graceful patina and near-zero carbon operational footprint.
+      </p>
+</div>
+</div>
+<!-- SECTION 3: BEFORE & AFTER COMPARISON SLIDER -->
+<div class="flex flex-col gap-space-sm mt-space-xl">
+<div class="flex items-center justify-between mb-1">
+<h2 class="font-headline-md text-headline-md text-on-surface">Site Transformation</h2>
+<span class="font-caption text-caption text-on-surface-variant">Slide to compare</span>
+</div>
+<div class="relative w-full h-64 rounded-2xl overflow-hidden shadow-md select-none touch-pan-y" id="slider-container">
+<!-- "After" Image (Full background) -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Finished high-end residential Craftsman home in Naperville Illinois with warm exterior timber brackets, honed stone water table, manicured lawn, architectural driveway, and elegant landscaping." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDTPrGPPsCzyDSHIBx62Jh0LRKpa5Jc3zoRN7_6ydfQxfbJ4DK2k5qS9sKlF1T0u3lDaxwEeQVPB1L8Y1m6-lKUGQMQCkBen4KYGkSHreffxdOGqzHUjjx5Yp1TJUIhkySkjyu_kXRn1oyMvNwKE8K4hPtVtIrSsI40_shMip6d695w9mojI9Enmiamr8FxoYYDPcPKZ-qPZmMUVh1Zdj1l0GNwcisrZP06wF94-U_X')">
+<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-caption text-caption font-semibold shadow-sm">
+          After (Completed)
+        </span>
+</div>
+<!-- "Before" Image (Clipped overlay) -->
+<div class="absolute inset-y-0 left-0 overflow-hidden bg-cover bg-center shadow-lg" data-alt="Original empty sloped residential plot in Naperville Illinois with overgrown prairie grass, raw utility markers, construction surveying stakes, and cloudy overcast sky." id="slider-before" style="width: 50%; background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDa3SCNdpUkw-xXniiaCbnnaO805vJN7vIA2uMb1sJE7JjVmFtKTUanHZ20N_yZInvpqI3bg5esLnQ4mFbb0ZhiISz1XI0sjij4YBnO2-RXJcc8ECfWYqCONAqeFQWTwD_rMYZ7v_2KbX_ye99GJFpIVxapsUXwkbMx0LUaEaaKIx38QCTUa0lxtkozFy4Vl1lY-OV81YHvR8P83w1VEv_E1RBCL_1JhQnCiNf-RtrK')">
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-on-surface/85 backdrop-blur-sm text-surface-container-lowest font-caption text-caption font-semibold shadow-sm">
+          Before (Original Lot)
+        </span>
+</div>
+<!-- Draggable Divider Handle -->
+<div class="absolute top-0 bottom-0 w-1 bg-surface-container-lowest cursor-ew-resize flex items-center justify-center shadow-[0_0_10px_rgba(0,0,0,0.3)]" id="slider-handle" style="left: 50%; transform: translateX(-50%);">
+<div class="w-8 h-8 rounded-full bg-surface-container-lowest text-primary shadow-md flex items-center justify-center -ml-0.5">
+<span class="material-symbols-outlined text-[18px]">drag_indicator</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 4: GALLERY GRID -->
+<div class="flex flex-col gap-space-sm mt-space-xl">
+<div class="flex items-center justify-between mb-1">
+<h2 class="font-headline-md text-headline-md text-on-surface">Curated Spaces</h2>
+<button class="text-primary font-label-md text-label-md flex items-center gap-1" onclick="openLightbox(0)">
+<span>View all 12</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<!-- 4 High-Res Photo Grid -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- 1. Great Room -->
+<div class="relative h-44 rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer group" onclick="openLightbox(0)">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Interior of the Naperville Craftsman Great Room showcasing double-height cathedral ceiling with hand-hewn oak trusses, limestone hearth fireplace, plush neutral modular sofa, and floor-to-ceiling glass looking toward courtyard." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA85Ee0_JDSyNtGus5D1iNrsoooCwwmGfQssNAHQd8cBwHtTQGmlgFpSTGp-YzQhbmHy9xV1CelubVWsQ6oZ30Ly2rHVpMZHgGhRp1LXB_KoSbkXiwGvzmPQ5H-nvGtU36rMOmry5jlSfL8NcRofatIXBnixW_1eC6EHiBg8JX52_LglxtJeyI-8_p9EA3PEf-ngZGsjWVgZwAdeNmatC9FpbE9YOae1EMY9RwvdokY')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<span class="absolute bottom-2.5 left-2.5 text-surface-container-lowest font-label-md text-caption font-semibold">Great Room</span>
+</div>
+<!-- 2. Gourmet Kitchen -->
+<div class="relative h-44 rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer group" onclick="openLightbox(1)">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Architectural culinary kitchen featuring monolithic quartzite waterfall island, rift-sawn oak bespoke cabinetry, brass minimalist tapware, and fluted glass pantry doors bathed in natural daylight." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvCkvF6_pJWCjRwv8U7jTA9MSWA4nFqp9eKZSq5NOg8Ze_tMKA5iujhwcTP1dO8HkN_v2xVAJd01kyZCVHRxfLF6MqbUicThHDajibAaJY6hMYs3R8nUjimE91B6IcXU5YqlsSRjuTNvODOm8btFHUlFlR9z6kX9P-PAuZAzg_J_mDNQUdWGxA6tgtFIE8f6esZkh2L-YbfrvlkX8YJd1Mj2mKOJkL5tOo7AA5DLDp')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<span class="absolute bottom-2.5 left-2.5 text-surface-container-lowest font-label-md text-caption font-semibold">Gourmet Kitchen</span>
+</div>
+<!-- 3. Primary Suite -->
+<div class="relative h-44 rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer group" onclick="openLightbox(2)">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Serene primary bedroom retreat with linen-wrapped wall panels, wide plank timber flooring, organic boucle lounge seating, and private morning balcony overlooking the woodland garden." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQ9DXlidyU8JF0tSJCcqdh5xooym8-0_aF0Q1vHgHktRjvcGJP21yz2fR_NCF8aw1nn3FLxtOFy9X9onHAYL_wBeEmIlxPl2EoBWf5B-nPY4uMcXvdjAVD2-ImhCasq9JY5J5ynZKTYx4PxCVXbcoSSWHFfoeZZH9qt-EW8WApzXjSbXabJ_qaA6APNsfCVl6C8vLnDUXKqJRgosKFnQuXY3IHbIuTyT_Y7NrIUxln')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<span class="absolute bottom-2.5 left-2.5 text-surface-container-lowest font-label-md text-caption font-semibold">Primary Suite</span>
+</div>
+<!-- 4. Rear Terrace -->
+<div class="relative h-44 rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer group" onclick="openLightbox(3)">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Outdoor living rear terrace with bluestone pavers, integrated cedar pergola, sleek outdoor fireplace, modern teak dining set, and low-profile garden lighting at sunset." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA6ynwJQXtYXnmVXA3-V30mz6ss8ey0sEneiv8fDppNcyrRba6aB9PsHCTC2TFAK_VO3QablB_dDdkf8rWfCTQAtQEhV-vpvykO3m1muyn8IdgAM1vKTkEs0DNN-7PKWiSsZPEhgveYzX31JUU_NRH9s93dCm85nrDFeLCCQw2P_grajWy8R_FTCYHv42hXozAcG5atkIi5WcmszzprIAmwM4lr30ba71da3XaxqY3W')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<span class="absolute bottom-2.5 left-2.5 text-surface-container-lowest font-label-md text-caption font-semibold">Rear Terrace</span>
+</div>
+</div>
+</div>
+<!-- SECTION 5: INTERACTIVE PHOTO LIGHTBOX MODAL PREVIEW -->
+<div class="relative w-full rounded-2xl overflow-hidden shadow-xl bg-inverse-surface text-surface-container-lowest p-space-md flex flex-col gap-3 mt-space-xl" id="lightbox-modal">
+<!-- Lightbox Top Controls -->
+<div class="flex items-center justify-between z-10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">photo_camera</span>
+<span class="font-caption text-caption text-inverse-on-surface tracking-wider uppercase" id="lightbox-counter">Photo 3 of 12</span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Full Zoom" class="w-8 h-8 rounded-full bg-surface-container-lowest/10 flex items-center justify-center hover:bg-surface-container-lowest/20 transition-colors">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span>
+</button>
+<button aria-label="Close Lightbox" class="w-8 h-8 rounded-full bg-surface-container-lowest/10 flex items-center justify-center hover:bg-surface-container-lowest/20 transition-colors" onclick="toggleLightboxDemo()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Active Zoom Photo Container -->
+<div class="relative w-full h-56 rounded-xl overflow-hidden shadow-md">
+<div class="w-full h-full bg-cover bg-center transition-all duration-300" data-alt="High-detail close-up of the primary suite artisanal master bath featuring free-standing cast resin soaking tub against honed basalt wall slabs and brass floor-mounted filler." id="lightbox-current-img" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAqZ9BKpHoxVjMYDwI8o6FkpdGkV4AfM7xgm39hCgeI9K1aqcgCLmIeasUeDGJ2AIKCF5gZRYtdm32vAqSxlzS-AOUN1o8zh4PsT97h50DtFbrQZzDCnxTjjiuIFx1IPdh6lXrnD5uRkOrAcEjH12CNy05V0a5BU5p30BmBNpe-wZ_4f0mLHGgf6E4wvluu8sY_OJZyF68fqQrZ3I0YQ1QR8erZQ_mQmcvnGtBGrCvO')"></div>
+<div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/80 to-transparent flex items-center justify-between text-surface-container-lowest">
+<span class="font-body-md text-caption" id="lightbox-caption">Primary Ensuite: Honed Basalt &amp; Resin Soaking Tub</span>
+<div class="flex items-center gap-1 text-primary-fixed">
+<span class="material-symbols-outlined text-[16px]">hd</span>
+<span class="font-caption text-caption">Ultra-Res</span>
+</div>
+</div>
+</div>
+<!-- Lightbox Navigation Stepper Bar -->
+<div class="flex items-center justify-between pt-1">
+<button class="px-3 py-1.5 rounded-full bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 text-inverse-on-surface font-label-md text-caption flex items-center gap-1 active:scale-95 transition-transform" onclick="navLightbox(-1)">
+<span class="material-symbols-outlined text-[14px]">arrow_back</span>
+        Previous
+      </button>
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/30"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/30"></span>
+<span class="w-4 h-1.5 rounded-full bg-primary-fixed"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/30"></span>
+</div>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 text-inverse-on-surface font-label-md text-caption flex items-center gap-1 active:scale-95 transition-transform" onclick="navLightbox(1)">
+        Next
+        <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- SECTION 6: BOTTOM CONVERSION CTA CARD -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-md flex flex-col gap-space-md mt-space-xl">
+<div class="flex items-start gap-3">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[24px]">real_estate_agent</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-title-md text-on-surface">Discuss a similar project</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-snug">
+          Speak directly with our master builder &amp; architectural principals about your custom home vision in Chicagoland.
+        </p>
+</div>
+</div>
+<div class="flex flex-col gap-2.5">
+<button class="w-full h-12 rounded-full bg-primary text-on-primary font-label-md text-title-sm flex items-center justify-center gap-2 shadow-md hover:bg-primary-container active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+        Request a Free Consultation
+      </button>
+<button class="w-full h-12 rounded-full bg-surface-container-low text-secondary font-label-md text-title-sm flex items-center justify-center gap-2 hover:bg-surface-container active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-[20px]">call</span>
+        Call Now • (630) 555-0192
+      </button>
+</div>
+</div>
+</div>
+<!-- Client-side Micro-interactions Script -->
+<script>
+  // Tab Switching Logic
+  function switchTab(tabId) {
+    const tabs = ['overview', 'gallery', 'details'];
+    tabs.forEach(tab => {
+      const btn = document.getElementById('tab-' + tab);
+      if (btn) {
+        if (tab === tabId) {
+          btn.className = "flex-1 py-2 rounded-full font-label-md text-label-md text-center bg-primary text-on-primary shadow-sm transition-all";
+        } else {
+          btn.className = "flex-1 py-2 rounded-full font-label-md text-label-md text-center text-on-surface-variant hover:text-on-surface transition-all";
+        }
+      }
+    });
+  }
+
+  // Before & After Interactive Slider Touch/Drag logic
+  const slider = document.getElementById('slider-container');
+  const beforeImg = document.getElementById('slider-before');
+  const handle = document.getElementById('slider-handle');
+
+  if (slider && beforeImg && handle) {
+    let isDragging = false;
+
+    function updateSlider(clientX) {
+      const rect = slider.getBoundingClientRect();
+      let pos = (clientX - rect.left) / rect.width;
+      if (pos < 0.05) pos = 0.05;
+      if (pos > 0.95) pos = 0.95;
+      const percentage = (pos * 100).toFixed(1) + '%';
+      beforeImg.style.width = percentage;
+      handle.style.left = percentage;
+    }
+
+    slider.addEventListener('mousedown', (e) => {
+      isDragging = true;
+      updateSlider(e.clientX);
+    });
+
+    window.addEventListener('mouseup', () => {
+      isDragging = false;
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isDragging) return;
+      updateSlider(e.clientX);
+    });
+
+    // Touch Support
+    slider.addEventListener('touchstart', (e) => {
+      isDragging = true;
+      updateSlider(e.touches[0].clientX);
+    }, { passive: true });
+
+    window.addEventListener('touchend', () => {
+      isDragging = false;
+    });
+
+    window.addEventListener('touchmove', (e) => {
+      if (!isDragging) return;
+      updateSlider(e.touches[0].clientX);
+    }, { passive: true });
+  }
+
+  // Lightbox Step Micro-interactions
+  const lightboxData = [
+    { title: "Great Room Cathedral Trusses", num: "1 of 12" },
+    { title: "Gourmet Quartzite Kitchen Island", num: "2 of 12" },
+    { title: "Primary Ensuite: Honed Basalt & Resin Tub", num: "3 of 12" },
+    { title: "Rear Bluestone Terrace & Fireplace", num: "4 of 12" }
+  ];
+  let currentPhotoIdx = 2; // Default starting at index 2 (Photo 3)
+
+  function openLightbox(idx) {
+    currentPhotoIdx = idx;
+    updateLightboxUI();
+    const modal = document.getElementById('lightbox-modal');
+    if (modal) {
+      modal.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  function navLightbox(direction) {
+    currentPhotoIdx = (currentPhotoIdx + direction + lightboxData.length) % lightboxData.length;
+    updateLightboxUI();
+  }
+
+  function updateLightboxUI() {
+    const item = lightboxData[currentPhotoIdx];
+    const captionEl = document.getElementById('lightbox-caption');
+    const counterEl = document.getElementById('lightbox-counter');
+    if (captionEl) captionEl.innerText = item.title;
+    if (counterEl) counterEl.innerText = "Photo " + item.num;
+  }
+
+  function toggleLightboxDemo() {
+    const modal = document.getElementById('lightbox-modal');
+    if (modal) {
+      modal.classList.toggle('opacity-50');
+    }
+  }
+</script></main></body></html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#f8f9ff;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container": "#e5eeff", "on-tertiary-container": "#d9e1db", "on-primary-fixed-variant": "#224f3f", "on-secondary-fixed-variant": "#60401e", "secondary": "#7b5733", "on-error-container": "#93000a", "tertiary": "#444c48", "on-secondary": "#ffffff", "inverse-surface": "#28313d", "background": "#f8f9ff", "tertiary-fixed": "#dce4df", "primary-fixed": "#bdedd7", "on-background": "#131c28", "primary-fixed-dim": "#a2d1bc", "on-secondary-fixed": "#2c1600", "surface-container-low": "#eff4ff", "on-primary-fixed": "#002116", "secondary-fixed-dim": "#ecbe92", "primary-container": "#3f6b5a", "on-error": "#ffffff", "on-tertiary-fixed": "#161d1a", "surface-bright": "#f8f9ff", "on-primary": "#ffffff", "surface-dim": "#d1daeb", "surface-variant": "#dae3f4", "on-tertiary-fixed-variant": "#414944", "surface-tint": "#3b6756", "secondary-fixed": "#ffdcbe", "error": "#ba1a1a", "outline-variant": "#c0c8c3", "on-primary-container": "#baead4", "outline": "#717974", "surface-container-high": "#e0e9f9", "on-surface": "#131c28", "surface-container-highest": "#dae3f4", "tertiary-fixed-dim": "#c0c8c3", "on-surface-variant": "#414944", "inverse-primary": "#a2d1bc", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "tertiary-container": "#5c645f", "primary": "#265343", "on-secondary-container": "#795632", "inverse-on-surface": "#eaf1ff", "on-tertiary": "#ffffff", "secondary-container": "#fecea1", "surface": "#f8f9ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter-tablet": "1.5rem", "gutter": "1rem", "margin-desktop": "3rem", "space-xl": "2rem", "space-sm": "0.5rem", "gutter-desktop": "2rem", "space-2xl": "3rem", "space-lg": "1.5rem", "space-md": "1rem", "margin-tablet": "2rem", "margin": "1rem", "space-xs": "0.25rem" }, fontFamily: { "body-md": ["Plus Jakarta Sans"], "display-hero": ["Playfair Display"], "title-md": ["Plus Jakarta Sans"], "caption": ["Plus Jakarta Sans"], "overline": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "display-hero-mobile": ["Playfair Display"], "headline-lg": ["Playfair Display"], "title-sm": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"] }, fontSize: { "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-hero": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "caption": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "overline": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "700" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "display-hero-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "title-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body-lg": ["15px", { "lineHeight": "22px", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="w-full h-6 px-gutter flex items-center justify-between text-on-surface select-none pt-1"><span class="font-label-md text-label-md font-semibold tracking-tight">11:30</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">signal_cellular_4_bar</span><span class="material-symbols-outlined text-[16px]">wifi</span><span class="material-symbols-outlined text-[16px]">battery_full</span></div></div><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[22px]">arrow_back</span></button><h1 class="font-title-md text-title-md text-on-surface truncate max-w-[200px]">Project Details</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Share" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">share</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full bg-surface pt-22 pb-10"><div class="flex flex-col w-full px-gutter space-y-space-xl">
+<!-- Hero Card (Flush inside content slot, no top margin, rich layered visual) -->
+<div class="relative w-full rounded-xl overflow-hidden shadow-md">
+<div class="bg-cover bg-center w-full h-72" data-alt="Stunning modern craftsman luxury custom home exterior in Chicagoland with natural limestone base, warm cedar siding, expansive architectural black-framed windows, manicured evening landscape lighting, and subtle woodland background under a soft dusk sky." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBtq-CN0UMMparkLTuZluubTu26CySG4fe4lPMfiZ6PUGlOVzh3REsB3EpSfmT3fklEF61dhF_iIr1vvDitEhCsbBavkSQwW-gzBsLzOwRbPBP5T-XMqPRqraRLji-ZpAPcbTPkwiKXHcAErOdHRGPiVXsN9B9Qelcju1gPHSmX_0F8Yvge5C_HWsXU4mR2P1kVbtYBaAPsHCRwft6S_Ic1CRdOSuBZ9oifSrerFjcA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/90 via-on-background/40 to-transparent flex flex-col justify-between p-space-md">
+<!-- Ambient Micro Status Tag -->
+<div class="flex justify-between items-center w-full">
+<span class="inline-flex items-center gap-space-xs px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary font-label-md text-label-md font-semibold shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+          Turnkey Craftsmanship
+        </span>
+<span class="px-2.5 py-1 rounded-full bg-on-background/60 backdrop-blur-md text-surface-container-lowest font-caption text-caption">
+          Est. 1998
+        </span>
+</div>
+<!-- Hero Titles -->
+<div class="space-y-space-xs">
+<p class="font-overline text-overline text-secondary-fixed tracking-wider uppercase">Signature Architectural Practice</p>
+<h2 class="font-display-hero-mobile text-display-hero-mobile text-surface-container-lowest drop-shadow-sm">Custom-Built Homes</h2>
+<div class="flex items-center gap-space-xs text-surface-container-low font-body-md text-body-md">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">location_on</span>
+<span>Tailored residences across Chicagoland</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Horizontal Filter Chips -->
+<div class="w-full -mx-gutter px-gutter overflow-x-auto no-scrollbar py-1">
+<div class="flex items-center gap-space-sm whitespace-nowrap min-w-max">
+<button class="px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold shadow-sm flex items-center gap-1.5 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[16px]">check</span>
+        Custom-Built Homes
+      </button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-tertiary font-label-md text-label-md font-medium shadow-sm hover:bg-surface-container-low transition-colors">
+        Architectural Services
+      </button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-tertiary font-label-md text-label-md font-medium shadow-sm hover:bg-surface-container-low transition-colors">
+        Home Renovations
+      </button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-tertiary font-label-md text-label-md font-medium shadow-sm hover:bg-surface-container-low transition-colors">
+        Home Remodeling
+      </button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-tertiary font-label-md text-label-md font-medium shadow-sm hover:bg-surface-container-low transition-colors">
+        Construction Consulting
+      </button>
+</div>
+</div>
+<!-- Introduction Statement -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-sm">
+<div class="flex items-center gap-space-xs text-primary font-overline text-overline uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">architecture</span>
+      Philosophy &amp; Vision
+    </div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+      From architectural concept to final turnkey delivery, we construct custom single-family homes that reflect your family's lifestyle, prioritizing structural integrity, energy efficiency, and timeless craftsmanship.
+    </p>
+</div>
+<!-- How This Service Helps -->
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-on-surface">How This Service Helps</h3>
+<span class="font-caption text-caption text-outline">End-to-End Care</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-md">
+<div class="flex items-start gap-space-md">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+</div>
+<div class="min-w-0">
+<h4 class="font-title-sm text-title-sm text-on-surface">Single Point of Contact</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Seamless unified leadership bridging design, engineering, zoning, and jobsite framing.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[20px]">energy_savings_leaf</span>
+</div>
+<div class="min-w-0">
+<h4 class="font-title-sm text-title-sm text-on-surface">High-Performance Building Envelope</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Continuous exterior insulation, net-zero readiness, and airtight residential durability.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[20px]">event_available</span>
+</div>
+<div class="min-w-0">
+<h4 class="font-title-sm text-title-sm text-on-surface">Transparent Milestone Schedules</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Weekly digital site logs, cloud-based progress photography, and real-time budget clarity.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+</div>
+<div class="min-w-0">
+<h4 class="font-title-sm text-title-sm text-on-surface">Premium Architectural Materials</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Locally quarried limestone, hand-hewn oak timber, and high-performance certified framing.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Example Project Types -->
+<div class="space-y-space-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Example Project Types</h3>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-medium">Modern Farmhouse</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-medium">Prairie Craftsman</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-medium">Transitional Two-Story</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-medium">High-Efficiency Smart Home</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-medium">Lakefront Residence</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-medium">Custom Infill Build</span>
+</div>
+</div>
+<!-- How This Differs From Other Services (Soft Sage Card) -->
+<div class="bg-primary-fixed/30 rounded-xl p-space-md shadow-sm space-y-space-xs">
+<div class="flex items-center gap-space-xs text-primary font-title-sm text-title-sm">
+<span class="material-symbols-outlined text-[20px]">layers</span>
+<span>How this differs from other services</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+      Unlike standard remodeling or partial additions, custom home building entails complete site feasibility, structural foundation engineering, and full architectural coordination from the ground up.
+    </p>
+</div>
+<!-- Related Projects Section (Horizontal Scroll) -->
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-on-surface">Related Projects</h3>
+<span class="font-label-md text-label-md font-semibold text-primary cursor-pointer">Explore All</span>
+</div>
+<div class="w-full -mx-gutter px-gutter overflow-x-auto no-scrollbar">
+<div class="flex items-stretch gap-space-md min-w-max pb-2">
+<!-- Project Card 1 -->
+<div class="w-64 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+<div class="w-full h-36 bg-cover bg-center" data-alt="Highland Park contemporary luxury residence with expansive minimalist glass facades, clean geometry, natural warm stone cladding, framed against verdant North Shore trees under afternoon sunshine." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpirXwhnufMW8bZ_yGzTry9jp1oRycbBjSkTS3RfGjPCZbE2UwRdZo1X6ZnlwgDeeDnhM2dgSNGX9XIREsx4P-w6GopTaD2G_02z9RVcNGkIdNhfi2YH3GQ5gtS14m08HG4sqDLf_jhDfpqoFGZaSjx1ZizQmEpSsl9C4AlgcGEgjVcr7rT0CA__LM6cEwOTKLPmoCD3T4WTPwvA21qmpJpkGgcJXWfb7eZnRD2S-r')"></div>
+<div class="p-space-md flex flex-col justify-between flex-grow space-y-space-sm">
+<div>
+<span class="font-overline text-overline uppercase text-secondary font-bold">Highland Park, IL</span>
+<h4 class="font-title-sm text-title-sm text-on-surface truncate">Highland Park Contemporary</h4>
+<p class="font-caption text-caption text-on-surface-variant">5,800 sq ft • 5 Beds, 6 Baths</p>
+</div>
+<button class="inline-flex items-center gap-space-xs text-primary font-label-md text-label-md font-semibold pt-1">
+<span>View Project</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="w-64 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+<div class="w-full h-36 bg-cover bg-center" data-alt="Glen Ellyn craftsman custom home with hand-cut fieldstone accents, wide cedar porches, bracketed gables, rich artisan front entrance doors and tranquil suburban garden landscaping." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCbn25fqrfMs-6Di8rxEk0c21GxrXS_h8OEB8RmjGPkMoVGEQ92-_P5xCE1WYz8XliZ9EIA_LI60kseO0ruqQuwEhkHAuvLil2Y8nV5g-CLNbQKN8nG_bYm7z57V0-x5H8ERbMRzDIXG_1qNYuBmsY9vUvYXjg1qDl1DcmfIzdS9yU1NdFcZCEo6bElUOVI2R86jE9I775lcLpTCjXlMYAc6qdqZ52BMBwrdRBPwuCF')"></div>
+<div class="p-space-md flex flex-col justify-between flex-grow space-y-space-sm">
+<div>
+<span class="font-overline text-overline uppercase text-secondary font-bold">Glen Ellyn, IL</span>
+<h4 class="font-title-sm text-title-sm text-on-surface truncate">Glen Ellyn Craftsman</h4>
+<p class="font-caption text-caption text-on-surface-variant">4,400 sq ft • 4 Beds, 4.5 Baths</p>
+</div>
+<button class="inline-flex items-center gap-space-xs text-primary font-label-md text-label-md font-semibold pt-1">
+<span>View Project</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Why Choose Us Compact Summary Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center gap-space-xs text-secondary font-overline text-overline uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">military_tech</span>
+      The Paul Design Standard
+    </div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Why Choose Us</h3>
+<div class="grid grid-cols-2 gap-space-sm pt-1">
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<p class="font-title-md text-title-md text-primary font-bold">25+</p>
+<p class="font-caption text-caption text-on-surface-variant">Years Building in Chicagoland</p>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<p class="font-title-md text-title-md text-primary font-bold">100%</p>
+<p class="font-caption text-caption text-on-surface-variant">On-Schedule Milestone Guarantee</p>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<p class="font-title-md text-title-md text-primary font-bold">1:1</p>
+<p class="font-caption text-caption text-on-surface-variant">Architect-Led Jobsite Supervisions</p>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<p class="font-title-md text-title-md text-primary font-bold">10-Yr</p>
+<p class="font-caption text-caption text-on-surface-variant">Comprehensive Structural Warranty</p>
+</div>
+</div>
+</div>
+<!-- Questions About This Service Accordion -->
+<div class="space-y-space-md">
+<h3 class="font-headline-md text-headline-md text-on-surface">Questions About This Service</h3>
+<div class="space-y-space-sm" id="faq-container">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm transition-all duration-200" id="faq-item-1">
+<button class="w-full p-space-md text-left flex items-center justify-between gap-space-sm cursor-pointer select-none" onclick="toggleFaq(1)" type="button">
+<span class="font-title-sm text-title-sm text-on-surface">Can we build on our own land lot?</span>
+<span class="material-symbols-outlined text-[22px] text-tertiary transition-transform duration-200" id="faq-icon-1">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md text-on-surface-variant font-body-md text-body-md hidden" id="faq-body-1">
+          Yes, absolutely. We evaluate privately owned lots for municipal setbacks, soil stability, utilities, grading, and architectural orientation prior to drafting your conceptual blueprints.
+        </div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm transition-all duration-200" id="faq-item-2">
+<button class="w-full p-space-md text-left flex items-center justify-between gap-space-sm cursor-pointer select-none" onclick="toggleFaq(2)" type="button">
+<span class="font-title-sm text-title-sm text-on-surface">What is the average timeline for design and build?</span>
+<span class="material-symbols-outlined text-[22px] text-tertiary transition-transform duration-200" id="faq-icon-2">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md text-on-surface-variant font-body-md text-body-md hidden" id="faq-body-2">
+          Most custom residences range between 11 to 16 months depending on municipal permitting times and square footage. Design and planning typically takes 3 to 4 months, followed by 8 to 12 months of master construction.
+        </div>
+</div>
+</div>
+</div>
+<!-- Bottom CTA Conversion Box -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-md space-y-space-md mb-space-lg">
+<div class="space-y-space-xs text-center">
+<span class="inline-flex p-2.5 rounded-full bg-secondary-fixed text-on-secondary-fixed mb-1">
+<span class="material-symbols-outlined text-[24px]">cottage</span>
+</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Ready to build your dream home?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mx-auto">
+        Speak directly with our senior principal architect to review your property or concept.
+      </p>
+</div>
+<div class="flex flex-col gap-space-sm pt-2">
+<button class="w-full h-12 rounded-xl bg-primary-container text-on-primary font-title-sm text-title-sm flex items-center justify-center gap-space-xs shadow-sm hover:opacity-95 active:scale-[0.99] transition-transform">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+        Request a Free Consultation
+      </button>
+<a class="w-full h-12 rounded-xl bg-surface-container-low text-on-surface font-title-sm text-title-sm flex items-center justify-center gap-space-xs hover:bg-surface-container transition-colors" href="tel:0000000000">
+<span class="material-symbols-outlined text-secondary text-[20px]">call</span>
+        Call Now • (000) 000-0000
+      </a>
+</div>
+</div>
+</div>
+<script>
+  function toggleFaq(index) {
+    const body = document.getElementById('faq-body-' + index);
+    const icon = document.getElementById('faq-icon-' + index);
+    if (!body || !icon) return;
+    const isHidden = body.classList.contains('hidden');
+    if (isHidden) {
+      body.classList.remove('hidden');
+      icon.style.transform = 'rotate(180deg)';
+    } else {
+      body.classList.add('hidden');
+      icon.style.transform = 'rotate(0deg)';
+    }
+  }
+</script></main><div class="fixed bottom-0 w-full z-50 pointer-events-none pb-safe"><div class="w-full flex justify-center pb-2 pt-1"><div class="w-32 h-1 bg-on-surface/40 rounded-full"></div></div></div></body></html>

@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-surface": "#28313d", "tertiary-container": "#5c645f", "outline-variant": "#c0c8c3", "secondary-fixed-dim": "#ecbe92", "primary-fixed-dim": "#a2d1bc", "surface-container-lowest": "#ffffff", "surface-container-highest": "#dae3f4", "on-surface": "#131c28", "secondary-fixed": "#ffdcbe", "on-primary-container": "#baead4", "surface-container": "#e5eeff", "surface-bright": "#f8f9ff", "on-tertiary-container": "#d9e1db", "surface-container-low": "#eff4ff", "inverse-primary": "#a2d1bc", "on-surface-variant": "#414944", "tertiary-fixed-dim": "#c0c8c3", "primary-fixed": "#bdedd7", "on-secondary-fixed-variant": "#60401e", "on-secondary-fixed": "#2c1600", "on-primary-fixed": "#002116", "on-primary": "#ffffff", "on-tertiary": "#ffffff", "error": "#ba1a1a", "on-tertiary-fixed-variant": "#414944", "surface-tint": "#3b6756", "outline": "#717974", "surface-container-high": "#e0e9f9", "on-secondary": "#ffffff", "tertiary": "#444c48", "surface": "#f8f9ff", "on-error": "#ffffff", "surface-variant": "#dae3f4", "primary-container": "#3f6b5a", "background": "#f8f9ff", "error-container": "#ffdad6", "secondary-container": "#fecea1", "tertiary-fixed": "#dce4df", "surface-dim": "#d1daeb", "on-primary-fixed-variant": "#224f3f", "on-secondary-container": "#795632", "primary": "#265343", "secondary": "#7b5733", "on-tertiary-fixed": "#161d1a", "on-error-container": "#93000a", "inverse-on-surface": "#eaf1ff", "on-background": "#131c28" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin-tablet": "2rem", "space-sm": "0.5rem", "space-2xl": "3rem", "space-xl": "2rem", "space-xs": "0.25rem", "gutter-desktop": "2rem", "margin": "1rem", "margin-desktop": "3rem", "space-md": "1rem", "gutter-tablet": "1.5rem", "gutter": "1rem", "space-lg": "1.5rem" }, fontFamily: { "body-lg": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "title-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "display-hero-mobile": ["Playfair Display"], "overline": ["Plus Jakarta Sans"], "headline-lg": ["Playfair Display"], "display-hero": ["Playfair Display"], "title-md": ["Plus Jakarta Sans"], "caption": ["Plus Jakarta Sans"] }, fontSize: { "body-lg": ["15px", { lineHeight: "22px", fontWeight: "400" }], "headline-md": ["20px", { lineHeight: "28px", fontWeight: "600" }], "title-sm": ["16px", { lineHeight: "24px", fontWeight: "600" }], "label-md": ["13px", { lineHeight: "18px", fontWeight: "500" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "display-hero-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "600" }], "overline": ["11px", { lineHeight: "14px", letterSpacing: "0.06em", fontWeight: "700" }], "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "display-hero": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "600" }], "title-md": ["18px", { lineHeight: "26px", fontWeight: "600" }], "caption": ["12px", { lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "500" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen antialiased"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[22px]">architecture</span><span class="font-headline-md text-headline-md text-on-surface tracking-tight">Portfolio</span></div><div class="flex items-center gap-space-sm"><a aria-label="Quick Actions" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" data-path="quick-actions-sheet" href="#"><span class="material-symbols-outlined text-[24px]">add_circle</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface px-margin"><div class="flex flex-col w-full pb-6 space-y-space-lg">
+<!-- Search & Filter Bar -->
+<div class="relative w-full">
+<div class="w-full bg-surface-container-low rounded-xl flex items-center px-4 py-3 shadow-sm">
+<span class="material-symbols-outlined text-outline text-[20px] mr-3">search</span>
+<input class="bg-transparent text-on-surface font-body-md text-body-md w-full outline-none placeholder:text-outline" placeholder="Search estates, neighborhoods, styles..." type="text"/>
+<button class="flex items-center justify-center p-1 text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Horizontal Filter Chips -->
+<div class="w-full -mx-margin px-margin overflow-x-auto flex items-center gap-space-xs no-scrollbar py-1">
+<button class="filter-chip active shrink-0 px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-sm" type="button">
+      All
+    </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-all" type="button">
+      Custom Homes
+    </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-all" type="button">
+      Kitchens
+    </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-all" type="button">
+      Bathrooms
+    </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-all" type="button">
+      Additions
+    </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-all" type="button">
+      Whole-Home Renovations
+    </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-all" type="button">
+      Basements
+    </button>
+</div>
+<!-- Counter & Sort Row -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-tertiary">6 projects</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-caption text-caption text-outline">Chicagoland Area</span>
+</div>
+<div class="flex items-center gap-1.5 cursor-pointer bg-surface-container-low px-3 py-1.5 rounded-full shadow-sm hover:bg-surface-container transition-colors">
+<span class="font-caption text-caption text-on-surface-variant">Sorted by:</span>
+<span class="font-label-md text-label-md text-primary font-medium">Featured</span>
+<span class="material-symbols-outlined text-[16px] text-primary">expand_more</span>
+</div>
+</div>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 gap-space-lg w-full" id="projects-container">
+<!-- Project Card 1 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col">
+<div class="relative w-full h-56 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Expansive Hinsdale Modern Prairie luxury estate featuring broad overhanging cedar eaves, natural Indiana limestone base, floor-to-ceiling divided glass panels, and manicured native midwestern grasses in golden hour architectural photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD97-D5jMvIGT_OqZkM3Ol6B5i_n1XisslqMNH7pNmiYCVZVEl46IL251Vm1id0CXpyMdjouiXp2ECxXWpOWdjOY9RA39HBiCJmCCyitSP1OuCpDmAUaTZRe5Km8Htk13U_C9dh54np4LUuEBa-Jr4SjveIfXxdnODdbAECccaOyg0EbNXFO2DZTEfEvfiskDrY693roqPs0_L9h3GrELpIyTadF9iNgL_2s9vYzuyC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-caption text-caption">Custom Home</span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container/90 backdrop-blur-md text-on-secondary-container font-caption text-caption">Sample Project</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-surface-bright">
+<div class="flex items-center gap-1 font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Hinsdale, IL</span>
+</div>
+<span class="font-caption text-caption">Completed 2024</span>
+</div>
+</div>
+<div class="p-4 flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface tracking-tight">Hinsdale Modern Prairie</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 line-clamp-2">Bespoke residential estate marrying classic Wrightian horizontality with tailored white oak millwork and geothermal hydronic heating.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between">
+<span class="font-caption text-caption text-tertiary">6,400 sq ft • 5 Bed • 6 Bath</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold hover:gap-2 transition-all" href="#">
+<span>View details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col">
+<div class="relative w-full h-56 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Stately historic brick residence in Oak Park Illinois with meticulously restored leaded art glass casement windows, restored copper gutters, custom hand-cut timber gables, surrounded by towering heritage oak trees in crisp morning sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc57rsda35zqDRUD-KBZ8f5cw8Uod25XZGygHcNIvBmilZpBYqfQ5qBhrFz8oDwJoQRpZCqV4Ocmgg0oLevVVq84EL9KrFOslVlRArZdp5rc0amv3yegi7h4ZXR4fAu4Cq7i1DGl2eHCyI30RCfXdi8yqLlnAlz0_Z5RDEEsbjyVENJyyJybl_Uj3sASNwKnA5e1y4tJRVYtbDIKhvXE07x7rE4Y21ynAG2VRReIjC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-caption text-caption">Whole-Home</span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container/90 backdrop-blur-md text-on-secondary-container font-caption text-caption">Sample Project</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-surface-bright">
+<div class="flex items-center gap-1 font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Oak Park, IL</span>
+</div>
+<span class="font-caption text-caption">Completed 2023</span>
+</div>
+</div>
+<div class="p-4 flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface tracking-tight">Oak Park Historic Restoration</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 line-clamp-2">Painstaking architectural preservation meeting local historic commission guidelines while integrating contemporary sub-zero kitchen suites.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between">
+<span class="font-caption text-caption text-tertiary">4,900 sq ft • Period Trim • Carriage House</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold hover:gap-2 transition-all" href="#">
+<span>View details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col">
+<div class="relative w-full h-56 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Grand luxury estate in Naperville Illinois featuring classical stone terrace, arched multi-pane French doors, a serene limestone reflecting pool, warm architectural garden uplighting, and manicured formal boxwood parterres." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlxfJu-zl9BtCOx0T4n-v-xZkVPTzlncPRCSBQkEPRQj3E46RWKapVrnZycdLdh2bfd5pTGb7_m3IRNhHNEVkjreyAvR_gcRoXuSQQaiyMCPS6qLS6h9X9AJKG0LA7dodZvYsAqU70udgVx6PACVvIl1m1u7HKoYP05-gUoXKX7L2FxOdi0dAy3eNSaR1S5uS3JLUoLVFKk0GjaJHAGoOA2SSepmUzLKLJV90e18UO"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-caption text-caption">Custom Home</span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container/90 backdrop-blur-md text-on-secondary-container font-caption text-caption">Sample Project</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-surface-bright">
+<div class="flex items-center gap-1 font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Naperville, IL</span>
+</div>
+<span class="font-caption text-caption">Completed 2024</span>
+</div>
+</div>
+<div class="p-4 flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface tracking-tight">Naperville Luxury Estate</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 line-clamp-2">Sited upon two private acres, an expansive custom retreat with cathedral ceiling timber framework, walk-in wine grotto, and veranda.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between">
+<span class="font-caption text-caption text-tertiary">7,800 sq ft • 6 Bed • Pool Pavilion</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold hover:gap-2 transition-all" href="#">
+<span>View details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 4 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col">
+<div class="relative w-full h-56 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Lake Michigan waterfront manor in Glencoe Illinois constructed of whitewashed masonry and slate roofing, dramatic double-height glass rotunda overlooking calm blue water, refined landscape architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtZlWHWB5mSpDhIZzhxRi_UtWjlv4hrwraYovAthu7_3WIfwoQ1fy1UEj7FM1Uadk7-3INTZavJV-LPI4_uh31QQ_4gSYimlm4rrrtmGMPtbAb962CFOLfBvcWnFHNpx1XrTQTJjprDxDzwhGLkwtoohzZMjw_mqhsxFX3Ecz9XGnpq9oos1vjd_19j1hVe50HF6FPFms6zaVLbLtf6DSTOybhR0j4NDiBRL_barOR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-caption text-caption">Custom Home</span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container/90 backdrop-blur-md text-on-secondary-container font-caption text-caption">Sample Project</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-surface-bright">
+<div class="flex items-center gap-1 font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Glencoe, IL</span>
+</div>
+<span class="font-caption text-caption">Completed 2023</span>
+</div>
+</div>
+<div class="p-4 flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface tracking-tight">Glencoe Lakeside Manor</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 line-clamp-2">Perched on the North Shore bluff, engineering feats anchored in bedrock allow uninterrupted panoramic lake vistas.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between">
+<span class="font-caption text-caption text-tertiary">8,200 sq ft • Bluff Walkway • Spa</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold hover:gap-2 transition-all" href="#">
+<span>View details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 5 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col">
+<div class="relative w-full h-56 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Charming Evanston Illinois Craftsman bungalow with a luminous contemporary rear conservatory addition, copper standing seam roof accent, artisan brick pathways, framed by blooming hydrangea bushes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsMpFAOJ_uw3qEpj_9_E45gTqtBn8Rcn4Kpdx016krWbJYFz8mDCe6v3QrY9D7siBNP0I0NyhvG_BeNFzEzctwjw_n5rcMuQNjWaPRsyF7_vYpuKku9yWwmqkk2Tx_kxnUsifvsNsULb5Y4E4PNJgsjPkgG9dpHEiErFKOV8InKEdo44P8Vd2SD55TVXTm0Q-cwB3YZRGqUP4Hs-_APol45D-OYSnNXGHCIatbJBG6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-caption text-caption">Addition</span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container/90 backdrop-blur-md text-on-secondary-container font-caption text-caption">Sample Project</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-surface-bright">
+<div class="flex items-center gap-1 font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Evanston, IL</span>
+</div>
+<span class="font-caption text-caption">Completed 2024</span>
+</div>
+</div>
+<div class="p-4 flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface tracking-tight">Evanston Craftsman Addition</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 line-clamp-2">Harmonious rear architectural extension featuring an open-concept vaulted family pavilion and luminous sunroom studio.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between">
+<span class="font-caption text-caption text-tertiary">1,850 sq ft Addition • Chef Kitchen</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold hover:gap-2 transition-all" href="#">
+<span>View details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 6 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col">
+<div class="relative w-full h-56 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Luxurious French Eclectic manor in Lake Forest Illinois with natural slate mansard roof, custom limestone quoin detailing, cast bronze lantern sconces, and symmetrical gravel motor court at dusk." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_tg1Ipyiuzqwhmmrl4N2YgzmxWBGSN3KKgktA1eQiedG7TwVigj0o6ANpXivOLdT3jHMvSdfs9LUz-EdC8YIVWR7401RQwkJxnvoYqOJwJwFOosyGMxQgJeC-290pISHQUVYIpdirMiM7yctvBNAv9r38m4lYK3JJQE7W9KAwFd5xgFaFQRdHc_JO1xT5PYSTQLmBmNw-H6hB9RGQGTPJ44jJCtvZjznx1B6h1OVI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-caption text-caption">Custom Home</span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container/90 backdrop-blur-md text-on-secondary-container font-caption text-caption">Sample Project</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-surface-bright">
+<div class="flex items-center gap-1 font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Lake Forest, IL</span>
+</div>
+<span class="font-caption text-caption">Completed 2022</span>
+</div>
+</div>
+<div class="p-4 flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface tracking-tight">Lake Forest French Eclectic</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 line-clamp-2">Classic European proportions paired with modern sustainable insulation, radiant limestone flooring, and hand-forged ironwork.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between">
+<span class="font-caption text-caption text-tertiary">7,100 sq ft • 5 Bed • Library</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold hover:gap-2 transition-all" href="#">
+<span>View details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Empty Filter State Sandbox Toggle -->
+<div class="flex items-center justify-between bg-surface-container-low p-3 rounded-xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">filter_alt_off</span>
+<span class="font-label-md text-label-md text-on-surface">Simulate empty category</span>
+</div>
+<button class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-caption text-caption font-semibold active:scale-95 transition-transform" id="toggle-empty-state-btn" type="button">
+      Toggle View
+    </button>
+</div>
+<!-- Empty Filter State Container (Hidden by default, toggleable) -->
+<div class="hidden w-full p-8 rounded-xl bg-surface-container-lowest shadow-sm flex-col items-center text-center" id="empty-state-box">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center mb-4 text-primary">
+<span class="material-symbols-outlined text-[32px]">architecture</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">No projects in this category yet</h4>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-6">
+      We are regularly photographing completed custom builds, refined additions, and historic restorations across Chicagoland.
+    </p>
+<button class="px-6 py-3 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold shadow-sm active:scale-95 transition-all" id="clear-filter-btn" type="button">
+      Clear filter
+    </button>
+</div>
+<!-- Before & After Interactive Comparison Section -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-4 shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-overline text-overline uppercase tracking-wider text-secondary">Craftsmanship in Depth</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Transformation spotlight</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">1924 Craftsman Revival • Hinsdale, IL</p>
+</div>
+<div class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">auto_awesome</span>
+</div>
+</div>
+<!-- Draggable Comparison Component -->
+<div class="relative w-full h-72 rounded-lg overflow-hidden select-none touch-pan-y cursor-ew-resize" id="comparison-slider">
+<!-- After Image (Background) -->
+<div class="absolute inset-0 w-full h-full bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Stunning architectural after photo of restored 1924 Craftsman home exterior with warm natural cedar siding, honed stone portico, pristine modern landscaping, and warm interior lighting glowing through restored windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7RawzRTDDlqyZbL4FBeAGYc5vKpli64WcB04aU8lOACeI8J7ddEFqVjtI7XAMZwajZAe2DB4fnSWZBtM8co8ZhLpwVZymMcnFj8l0MadBJNlOuwGTQxBEDvVvCibiebBVGY7W21FvwNP4SGI2dbf-KPCXbS3zLNOfFiTZcjR16d7pJ4C7cPfJkdRWLN-uYZH408wa69b1nujNDhGZqBR5Ft9ls-B_PqVaECtZK5Z2"/>
+<span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-primary/85 backdrop-blur-md text-on-primary font-caption text-caption font-semibold">After</span>
+</div>
+<!-- Before Image (Clipped Overlay) -->
+<div class="absolute inset-0 h-full overflow-hidden bg-surface-container" id="before-layer" style="width: 50%;">
+<div class="absolute inset-0 w-full h-full" style="width: 100vw; max-width: 480px;">
+<img class="w-full h-full object-cover" data-alt="Architectural before photo of aged 1924 Craftsman bungalow exterior with peeling paint, overgrown shrubs, sagging front porch columns, and weathered roof shingles on an overcast day." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC14rzbksT9zR_kbuoUv9g22Gzu0ZMnhdSX53i_FHr9pz_lAgTW0yvkXti2tzCTkHO9ctJVVo91ZWk0SzPjx_kiA7xOvbMjAKx64uDge7ngGOwWPVv40aMXySs_uy0ggWp3OTQA-wYRprox618XZJrc-zPfEcF_t25IzSJqvT24dtXWzZVe3J6bcLiYAoUDKrCfUAJaf-2_5sBWiUaDTjdRBVmlUtDN3-63V6ZSvyEM"/>
+</div>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-inverse-surface/85 backdrop-blur-md text-inverse-on-surface font-caption text-caption font-semibold">Before</span>
+</div>
+<!-- Center Divider Handle -->
+<div class="absolute top-0 bottom-0 w-0.5 bg-surface-container-lowest shadow-[0_0_12px_rgba(0,0,0,0.4)] flex items-center justify-center pointer-events-none" id="slider-handle" style="left: 50%;">
+<div class="w-8 h-8 rounded-full bg-surface-container-lowest shadow-md flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[16px]">drag_indicator</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-caption font-caption text-tertiary pt-1">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">touch_app</span>
+<span>Drag slider to compare transformation</span>
+</span>
+<span class="font-medium text-primary">Full facade overhaul</span>
+</div>
+</div>
+<!-- Video Gallery Strip -->
+<div class="w-full space-y-space-sm pt-2">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Walkthrough Cinema</h3>
+<p class="font-caption text-caption text-on-surface-variant">Guided high-definition architectural tours</p>
+</div>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center gap-0.5" href="#">
+<span>View all</span>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</a>
+</div>
+<div class="w-full -mx-margin px-margin overflow-x-auto flex gap-space-md no-scrollbar py-2">
+<!-- Video 1 -->
+<div class="shrink-0 w-72 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col group cursor-pointer">
+<div class="relative w-full h-40 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High-end architectural cinematic frame of a light-filled custom kitchen with large honed marble island, walnut acoustic slat paneling, and professional brass gas range." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0o6uKyqh4sCaAHUt2ayGo1j9fF51Yc-R7q4kQ9-2oDfFbpsR_mRkBYJwKFbT36J9LCBVfNCSPn4FLYR4w78PxylXqDrXCmGmL3hKomypopWrd6UKOd-848f3V7rPxavGluBU5tL0B_8787cOnWd6Pre1n2qvysNT6o4Vvkn5h-Tnlr1DZxykKTCVG5C9iUjqW8n6Xo4a8jxNflat8KLK0lEecB7yRpdRVX1hSDLwW"/>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-primary shadow-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[26px] ml-0.5" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded-full bg-black/70 backdrop-blur-sm text-surface-bright font-caption text-caption font-mono">
+            03:42
+          </div>
+</div>
+<div class="p-3">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Estate Tour</span>
+<h4 class="font-title-sm text-title-sm text-on-surface truncate">The Meadowlands Custom Build</h4>
+<p class="font-caption text-caption text-on-surface-variant mt-0.5">Narrated by Senior Architect Marcus Vance</p>
+</div>
+</div>
+<!-- Video 2 -->
+<div class="shrink-0 w-72 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col group cursor-pointer">
+<div class="relative w-full h-40 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cinematic shot of a master bathroom oasis with freestanding soaking tub positioned before a secluded Japanese garden lightwell, with rainfall steam shower fixtures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_OERHHu84bnBCqhfyrMnFV7EaUOY-sRIlHOkwhsIVBchpzMcrrDM30j3rYLR9NSV1--btjAAem8jUBjpDJZ24_OjggHubrkD_0Y6W-8WMKRrblZczhskrGLzfV8XAzofgFgAy06QLckERnKa20mstzFav4i6qnq0-TZS9nRV1Rlt83hgMaZb0_Iwdm7ePSbHVWdPfaJ3gMX3rZD-sonARTR1Dc3S0lEX6RlKgzWkc"/>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-primary shadow-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[26px] ml-0.5" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded-full bg-black/70 backdrop-blur-sm text-surface-bright font-caption text-caption font-mono">
+            02:18
+          </div>
+</div>
+<div class="p-3">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Spatial Vignette</span>
+<h4 class="font-title-sm text-title-sm text-on-surface truncate">Highland Park Master Suite</h4>
+<p class="font-caption text-caption text-on-surface-variant mt-0.5">Craft, custom acoustic detailing &amp; light</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Client Reviews Placeholder Container -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-5 shadow-sm space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface leading-tight">Client Testimonials</h4>
+<span class="font-caption text-caption text-outline">Third-party verified client narratives</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-4">
+<div class="flex items-center gap-1 text-secondary mb-2">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+        “Approved client reviews will appear here. Verified homeowner testimonials published upon completion.”
+      </p>
+<div class="mt-3 pt-2 flex items-center justify-between">
+<span class="font-caption text-caption text-tertiary">GuildQuality • Houzz Best of Design</span>
+<a class="font-label-md text-label-md text-primary font-medium hover:underline" href="#">Read more reviews</a>
+</div>
+</div>
+</div>
+<!-- Bottom Consultation Card -->
+<div class="w-full bg-primary-container text-on-primary rounded-xl p-6 shadow-md relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 w-44 h-44 rounded-full bg-surface-container-lowest/10 pointer-events-none"></div>
+<div class="relative z-10 flex flex-col space-y-4">
+<span class="font-overline text-overline uppercase tracking-wider text-secondary-fixed">Begin Your Vision</span>
+<h3 class="font-display-hero-mobile text-display-hero-mobile font-headline-md leading-tight">
+        Ready to craft your custom residence?
+      </h3>
+<p class="font-body-md text-body-md text-on-primary-container max-w-sm">
+        Schedule an introductory on-site consultation or portfolio walk-through with our architectural principals.
+      </p>
+<div class="pt-2 flex flex-col sm:flex-row gap-3">
+<a class="h-12 px-6 rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold flex items-center justify-center gap-2 shadow-sm active:scale-95 transition-all" data-path="contact-&amp;-consultation" href="#">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span>Request a Consultation</span>
+</a>
+<a class="h-12 px-6 rounded-full bg-primary text-on-primary font-label-md text-label-md font-medium flex items-center justify-center gap-2 hover:bg-primary/90 transition-colors" href="tel:0000000000">
+<span class="material-symbols-outlined text-[20px]">phone</span>
+<span>Call (000) 000-0000</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    // Before & After Interactive Slider Logic
+    const sliderContainer = document.getElementById('comparison-slider');
+    const beforeLayer = document.getElementById('before-layer');
+    const handle = document.getElementById('slider-handle');
+
+    if (sliderContainer && beforeLayer && handle) {
+      let isDragging = false;
+
+      function updateSlider(clientX) {
+        const rect = sliderContainer.getBoundingClientRect();
+        let position = clientX - rect.left;
+        if (position < 0) position = 0;
+        if (position > rect.width) position = rect.width;
+        const percentage = (position / rect.width) * 100;
+
+        beforeLayer.style.width = percentage + '%';
+        handle.style.left = percentage + '%';
+      }
+
+      sliderContainer.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        updateSlider(e.clientX);
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!isDragging) return;
+        updateSlider(e.clientX);
+      });
+
+      window.addEventListener('mouseup', () => {
+        isDragging = false;
+      });
+
+      // Touch events for mobile
+      sliderContainer.addEventListener('touchstart', (e) => {
+        isDragging = true;
+        updateSlider(e.touches[0].clientX);
+      }, { passive: true });
+
+      window.addEventListener('touchmove', (e) => {
+        if (!isDragging) return;
+        updateSlider(e.touches[0].clientX);
+      }, { passive: true });
+
+      window.addEventListener('touchend', () => {
+        isDragging = false;
+      });
+    }
+
+    // Interactive Filter Chips & Empty State Toggle
+    const chips = document.querySelectorAll('.filter-chip');
+    const projectsContainer = document.getElementById('projects-container');
+    const emptyStateBox = document.getElementById('empty-state-box');
+    const toggleEmptyBtn = document.getElementById('toggle-empty-state-btn');
+    const clearFilterBtn = document.getElementById('clear-filter-btn');
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', function() {
+        chips.forEach(c => {
+          c.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          c.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        });
+        this.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+        this.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+
+        // If 'Basements' is clicked, show empty state as an example
+        if (this.textContent.trim() === 'Basements') {
+          projectsContainer.classList.add('hidden');
+          emptyStateBox.classList.remove('hidden');
+          emptyStateBox.classList.add('flex');
+        } else {
+          projectsContainer.classList.remove('hidden');
+          emptyStateBox.classList.add('hidden');
+          emptyStateBox.classList.remove('flex');
+        }
+      });
+    });
+
+    if (toggleEmptyBtn) {
+      toggleEmptyBtn.addEventListener('click', () => {
+        const isHidden = emptyStateBox.classList.contains('hidden');
+        if (isHidden) {
+          projectsContainer.classList.add('hidden');
+          emptyStateBox.classList.remove('hidden');
+          emptyStateBox.classList.add('flex');
+        } else {
+          projectsContainer.classList.remove('hidden');
+          emptyStateBox.classList.add('hidden');
+          emptyStateBox.classList.remove('flex');
+        }
+      });
+    }
+
+    if (clearFilterBtn) {
+      clearFilterBtn.addEventListener('click', () => {
+        projectsContainer.classList.remove('hidden');
+        emptyStateBox.classList.add('hidden');
+        emptyStateBox.classList.remove('flex');
+        // Reset to first chip
+        chips.forEach((c, idx) => {
+          if (idx === 0) {
+            c.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+            c.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          } else {
+            c.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+            c.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+          }
+        });
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe pointer-events-none" data-active-classes="text-primary font-semibold"><div class="px-margin pb-space-sm"><div class="pointer-events-auto h-16 rounded-full bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_8px_32px_-4px_rgba(27,36,48,0.08),0_2px_8px_-2px_rgba(27,36,48,0.04)] flex items-center justify-around px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] transition-colors text-primary font-semibold" data-path="portfolio" href="#"><span class="material-symbols-outlined text-[22px]">apartment</span><span class="font-caption text-caption">Portfolio</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="about-us" href="#"><span class="material-symbols-outlined text-[22px]">corporate_fare</span><span class="font-caption text-caption">About</span></a><a class="flex items-center justify-center w-12 h-12 rounded-full bg-primary text-on-primary shadow-[0_4px_12px_rgba(63,107,90,0.25)] min-w-[48px] min-h-[48px] -mt-2 transition-transform active:scale-95" data-path="quick-actions-sheet" href="#"><span class="material-symbols-outlined text-[24px]">add</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="contact-&amp;-consultation" href="#"><span class="material-symbols-outlined text-[22px]">calendar_today</span><span class="font-caption text-caption">Consult</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="more-menu" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-caption text-caption">More</span></a></div></div></nav></body></html>
