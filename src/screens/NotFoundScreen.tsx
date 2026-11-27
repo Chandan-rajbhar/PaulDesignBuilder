@@ -28,7 +28,7 @@ export const NotFoundScreen: React.FC = () => {
         position: 'relative',
         boxSizing: 'border-box',
         alignItems: 'center',
-        padding: '32px 20px calc(var(--safe-bottom, 24px) + 20px) 20px',
+        padding: '32px 20px calc(var(--tab-bar-height, 68px) + 16px) 20px',
         textAlign: 'center',
       }}
     >

@@ -4,10 +4,8 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { useDocumentHead } from '../hooks/useDocumentHead';
 import { servicesData } from '../data/services';
 import { projectsData } from '../data/projects';
-import { brandConfig } from '../config/brand';
 import {
   Chip,
-  AccordionItem,
   ProjectCard,
   Button,
   IconButton,
@@ -16,8 +14,6 @@ import {
 import {
   ArrowLeft,
   CheckCircle,
-  PhoneCall,
-  Calendar,
   Layers,
   Compass,
   FileText,
@@ -160,42 +156,35 @@ export const ServiceDetailScreen: React.FC = () => {
         overflow: 'hidden',
       }}
     >
-      {/* Top Header Bar */}
-      <header
+      {/* Sub-Navigation Bar with Back */}
+      <div
         style={{
-          position: 'sticky',
-          top: 0,
-          left: 0,
-          right: 0,
-          height: '56px',
-          paddingLeft: '16px',
-          paddingRight: '16px',
-          backgroundColor: 'rgba(248, 249, 255, 0.95)',
-          backdropFilter: 'blur(16px)',
-          WebkitBackdropFilter: 'blur(16px)',
+          height: '48px',
+          paddingLeft: '12px',
+          paddingRight: '12px',
+          backgroundColor: 'var(--color-surface, #f8f9ff)',
           borderBottom: '1px solid var(--color-border-delicate, #e2e0d8)',
           display: 'flex',
           alignItems: 'center',
-          justifyContent: 'space-between',
-          zIndex: 30,
           flexShrink: 0,
+          zIndex: 10,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', minWidth: 0 }}>
           <IconButton
-            icon={<ArrowLeft size={20} />}
+            icon={<ArrowLeft size={18} />}
             accessibilityLabel="Back to services"
             onPress={() => navigate('/services')}
-            size={40}
+            size={36}
           />
           <Text
             as="h1"
             style={{
               fontFamily: 'var(--font-display)',
-              fontSize: '17px',
+              fontSize: '15px',
               fontWeight: 600,
               color: 'var(--color-on-surface, #131c28)',
-              maxWidth: '190px',
+              maxWidth: '260px',
               overflow: 'hidden',
               textOverflow: 'ellipsis',
               whiteSpace: 'nowrap',
@@ -204,28 +193,7 @@ export const ServiceDetailScreen: React.FC = () => {
             {currentService.title}
           </Text>
         </div>
-
-        {brandConfig.phone && (
-          <a
-            href={`tel:${brandConfig.phoneRaw || brandConfig.phone}`}
-            aria-label="Call builder"
-            style={{
-              width: '40px',
-              height: '40px',
-              borderRadius: '50%',
-              backgroundColor: 'var(--color-surface-container-low, #eff4ff)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: 'var(--color-primary, #3F6B5A)',
-              textDecoration: 'none',
-              border: '1px solid var(--color-border-delicate, #e2e0d8)',
-            }}
-          >
-            <PhoneCall size={18} />
-          </a>
-        )}
-      </header>
+      </div>
 
       {/* Main Scroll Content */}
       <main
@@ -234,7 +202,7 @@ export const ServiceDetailScreen: React.FC = () => {
           overflowY: 'auto',
           WebkitOverflowScrolling: 'touch',
           paddingTop: '16px',
-          paddingBottom: 'calc(var(--tab-bar-height, 68px) + var(--safe-bottom, 24px) + 32px)',
+          paddingBottom: 'calc(var(--tab-bar-height, 68px) + 16px)',
           display: 'flex',
           flexDirection: 'column',
           gap: '20px',
@@ -682,114 +650,6 @@ export const ServiceDetailScreen: React.FC = () => {
             </div>
           </section>
         )}
-
-        {/* SECTION 7: Service-Specific FAQs */}
-        {currentService.faqs.length > 0 && (
-          <section style={{ padding: '0 16px', display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            <SectionHeader
-              title={`${currentService.title} FAQs`}
-              badge="Clarifications"
-            />
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-              {currentService.faqs.map((faq, idx) => (
-                <AccordionItem
-                  key={idx}
-                  id={`svc-faq-${idx}`}
-                  number={`0${idx + 1}`}
-                  title={faq.question}
-                  content={<Text>{faq.answer}</Text>}
-                  defaultExpanded={idx === 0}
-                />
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* SECTION 8: Bottom Consultation CTA */}
-        <section style={{ padding: '0 16px' }}>
-          <div
-            style={{
-              borderRadius: 'var(--radius-card, 16px)',
-              backgroundColor: 'var(--color-surface-container-lowest, #ffffff)',
-              border: '1px solid var(--color-border-delicate, #e2e0d8)',
-              boxShadow: 'var(--shadow-sm)',
-              padding: '20px',
-              display: 'flex',
-              flexDirection: 'column',
-              gap: '12px',
-              textAlign: 'center',
-              alignItems: 'center',
-            }}
-          >
-            <span
-              style={{
-                fontSize: '11px',
-                fontWeight: 700,
-                textTransform: 'uppercase',
-                color: 'var(--color-secondary, #7b5733)',
-                letterSpacing: '0.06em',
-              }}
-            >
-              Discuss Your {currentService.title} Project
-            </span>
-            <Text
-              as="h3"
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontSize: '20px',
-                fontWeight: 600,
-                color: 'var(--color-on-surface, #131c28)',
-              }}
-            >
-              Request a Free Initial Consultation
-            </Text>
-            <Text
-              style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: '13px',
-                lineHeight: '19px',
-                color: 'var(--color-on-surface-variant, #414944)',
-                maxWidth: '300px',
-              }}
-            >
-              We assess property feasibility, architectural options, and preliminary budget considerations.
-            </Text>
-
-            <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '8px', paddingTop: '4px' }}>
-              <Button
-                variant="primary"
-                fullWidth
-                onPress={() => navigate('/contact')}
-                icon={<Calendar size={18} />}
-              >
-                Schedule Consultation
-              </Button>
-              {brandConfig.phone && (
-                <a
-                  href={`tel:${brandConfig.phoneRaw || brandConfig.phone}`}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    gap: '6px',
-                    height: '46px',
-                    borderRadius: '14px',
-                    backgroundColor: 'var(--color-surface-container-low, #eff4ff)',
-                    color: 'var(--color-on-surface, #131c28)',
-                    textDecoration: 'none',
-                    fontWeight: 600,
-                    fontSize: '14px',
-                    fontFamily: 'var(--font-sans)',
-                    border: '1px solid var(--color-border-delicate, #e2e0d8)',
-                  }}
-                >
-                  <PhoneCall size={16} />
-                  <span>Call {brandConfig.phone}</span>
-                </a>
-              )}
-            </div>
-          </div>
-        </section>
       </main>
     </div>
   );

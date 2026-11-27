@@ -65,61 +65,6 @@ export const PortfolioScreen: React.FC = () => {
         overflow: 'hidden',
       }}
     >
-      {/* Top Header Bar */}
-      <header
-        style={{
-          position: 'sticky',
-          top: 0,
-          left: 0,
-          right: 0,
-          height: '56px',
-          paddingLeft: '16px',
-          paddingRight: '16px',
-          backgroundColor: 'rgba(248, 249, 255, 0.95)',
-          backdropFilter: 'blur(16px)',
-          WebkitBackdropFilter: 'blur(16px)',
-          borderBottom: '1px solid var(--color-border-delicate, #e2e0d8)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          zIndex: 30,
-          flexShrink: 0,
-        }}
-      >
-        <div>
-          <Text
-            as="h1"
-            style={{
-              fontFamily: 'var(--font-display)',
-              fontSize: '18px',
-              fontWeight: 600,
-              color: 'var(--color-on-surface, #131c28)',
-            }}
-          >
-            Portfolio
-          </Text>
-        </div>
-
-        <Pressable
-          onPress={() => navigate('/contact')}
-          accessibilityRole="button"
-          accessibilityLabel="Consultation"
-          style={({ pressed, hovered }) => ({
-            padding: '6px 14px',
-            borderRadius: '9999px',
-            backgroundColor: hovered ? 'var(--color-primary-dark, #265343)' : 'var(--color-primary, #3F6B5A)',
-            color: '#ffffff',
-            transform: pressed ? 'scale(0.96)' : 'none',
-            transition: 'all 0.15s ease',
-            cursor: 'pointer',
-          })}
-        >
-          <Text style={{ fontFamily: 'var(--font-sans)', fontSize: '12px', fontWeight: 600, color: '#ffffff' }}>
-            Consultation
-          </Text>
-        </Pressable>
-      </header>
-
       {/* Main Scroll Content */}
       <main
         style={{
@@ -127,7 +72,7 @@ export const PortfolioScreen: React.FC = () => {
           overflowY: 'auto',
           WebkitOverflowScrolling: 'touch',
           paddingTop: '16px',
-          paddingBottom: 'calc(var(--tab-bar-height, 68px) + var(--safe-bottom, 24px) + 32px)',
+          paddingBottom: 'calc(var(--tab-bar-height, 68px) + 16px)',
           display: 'flex',
           flexDirection: 'column',
           gap: '24px',
@@ -172,7 +117,7 @@ export const PortfolioScreen: React.FC = () => {
             ))}
           </div>
 
-          <div style={{ padding: '0 16px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+          <div style={{ padding: '0 16px' }}>
             {filteredProjects.length === 0 ? (
               <div
                 style={{
@@ -231,9 +176,17 @@ export const PortfolioScreen: React.FC = () => {
                 </Button>
               </div>
             ) : (
-              filteredProjects.map((project) => (
-                <ProjectCard key={project.slug} project={project} />
-              ))
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(2, 1fr)',
+                  gap: '12px',
+                }}
+              >
+                {filteredProjects.map((project) => (
+                  <ProjectCard key={project.slug} project={project} variant="grid" />
+                ))}
+              </div>
             )}
           </div>
         </section>

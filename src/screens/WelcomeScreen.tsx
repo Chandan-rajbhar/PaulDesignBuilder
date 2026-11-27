@@ -172,7 +172,7 @@ export const WelcomeScreen: React.FC = () => {
       </div>
 
       {/* Narrative & Action Suite */}
-      <View style={{ padding: '24px 20px 36px 20px', gap: '20px', flex: 1, justifyContent: 'space-between' }}>
+      <View style={{ padding: '24px 20px calc(var(--tab-bar-height, 68px) + 16px) 20px', gap: '20px', flex: 1, justifyContent: 'space-between' }}>
         <View style={{ gap: '8px' }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: '8px' }}>
             <span style={{ width: '16px', height: '2px', backgroundColor: 'var(--color-secondary, #7b5733)' }} />

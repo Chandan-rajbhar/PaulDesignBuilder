@@ -1,8 +1,7 @@
 import React from 'react';
-import { View, Text, Pressable } from '../components/rn';
+import { Text, Pressable } from '../components/rn';
 import { useNavigate } from 'react-router-dom';
 import { useDocumentHead } from '../hooks/useDocumentHead';
-import { brandConfig } from '../config/brand';
 import { servicesData } from '../data/services';
 import { projectsData } from '../data/projects';
 import { videosData } from '../data/videos';
@@ -13,7 +12,7 @@ import {
   SectionHeader,
   VideoCard,
 } from '../components/ui';
-import { PhoneCall, Compass, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 export const HomeScreen: React.FC = () => {
   const navigate = useNavigate();
@@ -40,126 +39,6 @@ export const HomeScreen: React.FC = () => {
         overflow: 'hidden',
       }}
     >
-      {/* Top Header - Sticky at the top */}
-      <header
-        style={{
-          position: 'sticky',
-          top: 0,
-          left: 0,
-          right: 0,
-          height: '56px',
-          paddingLeft: '16px',
-          paddingRight: '16px',
-          backgroundColor: 'rgba(248, 249, 255, 0.95)',
-          backdropFilter: 'blur(16px)',
-          WebkitBackdropFilter: 'blur(16px)',
-          borderBottom: '1px solid var(--color-border-delicate, #e2e0d8)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          zIndex: 30,
-          flexShrink: 0,
-        }}
-      >
-        {/* Brand Monogram & Logo Mark */}
-        <Pressable
-          onPress={() => navigate('/')}
-          accessibilityRole="link"
-          accessibilityLabel="Paul Design Builders Home"
-          style={{ flexDirection: 'row', alignItems: 'center', gap: '8px' }}
-        >
-          <div
-            style={{
-              width: '34px',
-              height: '34px',
-              borderRadius: '8px',
-              backgroundColor: 'var(--color-primary, #3F6B5A)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: '#ffffff',
-            }}
-          >
-            <Compass size={20} />
-          </div>
-          <View>
-            <Text
-              style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: '14px',
-                fontWeight: 700,
-                color: 'var(--color-on-surface, #131c28)',
-                lineHeight: '18px',
-              }}
-            >
-              {brandConfig.name}
-            </Text>
-            <Text
-              style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: '10px',
-                fontWeight: 600,
-                textTransform: 'uppercase',
-                letterSpacing: '0.06em',
-                color: 'var(--color-secondary, #7b5733)',
-              }}
-            >
-              Chicagoland
-            </Text>
-          </View>
-        </Pressable>
-
-        {/* Action Controls: Phone Button & Consultation Pill */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-          {brandConfig.phone && (
-            <a
-              href={`tel:${brandConfig.phoneRaw || brandConfig.phone}`}
-              aria-label="Direct phone line"
-              style={{
-                width: '36px',
-                height: '36px',
-                borderRadius: '50%',
-                backgroundColor: 'var(--color-surface-container-low, #eff4ff)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: 'var(--color-primary, #3F6B5A)',
-                textDecoration: 'none',
-                border: '1px solid var(--color-border-delicate, #e2e0d8)',
-              }}
-            >
-              <PhoneCall size={17} />
-            </a>
-          )}
-
-          <Pressable
-            onPress={() => navigate('/contact')}
-            accessibilityRole="button"
-            accessibilityLabel="Request consultation"
-            style={({ pressed, hovered }) => ({
-              padding: '6px 14px',
-              borderRadius: '9999px',
-              backgroundColor: hovered ? 'var(--color-primary-dark, #265343)' : 'var(--color-primary, #3F6B5A)',
-              color: '#ffffff',
-              transform: pressed ? 'scale(0.96)' : 'none',
-              transition: 'all 0.15s ease',
-              cursor: 'pointer',
-            })}
-          >
-            <Text
-              style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: '12px',
-                fontWeight: 600,
-                color: '#ffffff',
-              }}
-            >
-              Consultation
-            </Text>
-          </Pressable>
-        </div>
-      </header>
-
       {/* Main Scrollable Content */}
       <main
         style={{
@@ -167,7 +46,7 @@ export const HomeScreen: React.FC = () => {
           overflowY: 'auto',
           WebkitOverflowScrolling: 'touch',
           paddingTop: '16px',
-          paddingBottom: 'calc(var(--tab-bar-height, 68px) + var(--safe-bottom, 24px) + 32px)',
+          paddingBottom: 'calc(var(--tab-bar-height, 68px) + 16px)',
           display: 'flex',
           flexDirection: 'column',
           gap: '28px',

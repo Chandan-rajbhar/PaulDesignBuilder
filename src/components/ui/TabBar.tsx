@@ -45,7 +45,7 @@ export const TabBar: React.FC<TabBarProps> = ({ onRequestConsultation }) => {
       label: 'More',
       path: '/more',
       icon: MoreHorizontal,
-      isActive: currentPath === '/more' || currentPath === '/about' || currentPath === '/contact',
+      isActive: currentPath === '/more' || currentPath === '/about' || currentPath === '/contact' || currentPath === '/profile',
     },
   ];
 

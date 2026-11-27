@@ -7,12 +7,14 @@ import { Skeleton } from '../components/ui';
 const WelcomeScreen = lazy(() => import('../screens/WelcomeScreen').then(m => ({ default: m.WelcomeScreen })));
 const HomeScreen = lazy(() => import('../screens/HomeScreen').then(m => ({ default: m.HomeScreen })));
 const AboutScreen = lazy(() => import('../screens/AboutScreen').then(m => ({ default: m.AboutScreen })));
+const TeamScreen = lazy(() => import('../screens/TeamScreen').then(m => ({ default: m.TeamScreen })));
 const ServicesScreen = lazy(() => import('../screens/ServicesScreen').then(m => ({ default: m.ServicesScreen })));
 const ServiceDetailScreen = lazy(() => import('../screens/ServiceDetailScreen').then(m => ({ default: m.ServiceDetailScreen })));
 const PortfolioScreen = lazy(() => import('../screens/PortfolioScreen').then(m => ({ default: m.PortfolioScreen })));
 const ProjectDetailScreen = lazy(() => import('../screens/ProjectDetailScreen').then(m => ({ default: m.ProjectDetailScreen })));
 const ContactScreen = lazy(() => import('../screens/ContactScreen').then(m => ({ default: m.ContactScreen })));
 const MoreScreen = lazy(() => import('../screens/MoreScreen').then(m => ({ default: m.MoreScreen })));
+const ProfileScreen = lazy(() => import('../screens/ProfileScreen').then(m => ({ default: m.ProfileScreen })));
 const FaqsScreen = lazy(() => import('../screens/FaqsScreen').then(m => ({ default: m.FaqsScreen })));
 const NotFoundScreen = lazy(() => import('../screens/NotFoundScreen').then(m => ({ default: m.NotFoundScreen })));
 
@@ -67,6 +69,14 @@ export const router = createBrowserRouter([
         ),
       },
       {
+        path: 'team',
+        element: (
+          <Suspense fallback={<ScreenFallback />}>
+            <TeamScreen />
+          </Suspense>
+        ),
+      },
+      {
         path: 'services',
         element: (
           <Suspense fallback={<ScreenFallback />}>
@@ -111,6 +121,14 @@ export const router = createBrowserRouter([
         element: (
           <Suspense fallback={<ScreenFallback />}>
             <MoreScreen />
+          </Suspense>
+        ),
+      },
+      {
+        path: 'profile',
+        element: (
+          <Suspense fallback={<ScreenFallback />}>
+            <ProfileScreen />
           </Suspense>
         ),
       },

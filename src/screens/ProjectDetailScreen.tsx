@@ -17,7 +17,6 @@ import {
   Bath,
   Clock,
   Home,
-  Calendar,
   Layers,
   ExternalLink,
   X,
@@ -111,42 +110,36 @@ export const ProjectDetailScreen: React.FC = () => {
         overflow: 'hidden',
       }}
     >
-      {/* Top Header Bar */}
-      <header
+      {/* Sub-Navigation Bar with Back & Share */}
+      <div
         style={{
-          position: 'sticky',
-          top: 0,
-          left: 0,
-          right: 0,
-          height: '56px',
-          paddingLeft: '16px',
-          paddingRight: '16px',
-          backgroundColor: 'rgba(248, 249, 255, 0.95)',
-          backdropFilter: 'blur(16px)',
-          WebkitBackdropFilter: 'blur(16px)',
+          height: '48px',
+          paddingLeft: '12px',
+          paddingRight: '12px',
+          backgroundColor: 'var(--color-surface, #f8f9ff)',
           borderBottom: '1px solid var(--color-border-delicate, #e2e0d8)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          zIndex: 30,
           flexShrink: 0,
+          zIndex: 10,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', minWidth: 0 }}>
           <IconButton
-            icon={<ArrowLeft size={20} />}
+            icon={<ArrowLeft size={18} />}
             accessibilityLabel="Back to portfolio"
             onPress={() => navigate('/portfolio')}
-            size={40}
+            size={36}
           />
           <Text
             as="h1"
             style={{
               fontFamily: 'var(--font-display)',
-              fontSize: '17px',
+              fontSize: '15px',
               fontWeight: 600,
               color: 'var(--color-on-surface, #131c28)',
-              maxWidth: '200px',
+              maxWidth: '220px',
               overflow: 'hidden',
               textOverflow: 'ellipsis',
               whiteSpace: 'nowrap',
@@ -168,9 +161,9 @@ export const ProjectDetailScreen: React.FC = () => {
               }).catch(() => {});
             }
           }}
-          size={40}
+          size={36}
         />
-      </header>
+      </div>
 
       {/* Main Scroll Content */}
       <main
@@ -179,7 +172,7 @@ export const ProjectDetailScreen: React.FC = () => {
           overflowY: 'auto',
           WebkitOverflowScrolling: 'touch',
           paddingTop: '16px',
-          paddingBottom: 'calc(var(--tab-bar-height, 68px) + var(--safe-bottom, 24px) + 32px)',
+          paddingBottom: 'calc(var(--tab-bar-height, 68px) + 16px)',
           display: 'flex',
           flexDirection: 'column',
           gap: '20px',
@@ -852,66 +845,6 @@ export const ProjectDetailScreen: React.FC = () => {
             />
           </section>
         )}
-
-        {/* MODULE 14: CONSULTATION CTA */}
-        <section style={{ padding: '0 16px' }}>
-          <div
-            style={{
-              borderRadius: 'var(--radius-card, 16px)',
-              backgroundColor: 'var(--color-surface-container-lowest, #ffffff)',
-              border: '1px solid var(--color-border-delicate, #e2e0d8)',
-              boxShadow: 'var(--shadow-sm)',
-              padding: '20px',
-              display: 'flex',
-              flexDirection: 'column',
-              gap: '12px',
-              textAlign: 'center',
-              alignItems: 'center',
-            }}
-          >
-            <span
-              style={{
-                fontSize: '11px',
-                fontWeight: 700,
-                textTransform: 'uppercase',
-                color: 'var(--color-secondary, #7b5733)',
-                letterSpacing: '0.06em',
-              }}
-            >
-              Inspired by {project.name}?
-            </span>
-            <Text
-              as="h3"
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontSize: '20px',
-                fontWeight: 600,
-                color: 'var(--color-on-surface, #131c28)',
-              }}
-            >
-              Discuss a Similar Project
-            </Text>
-            <Text
-              style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: '13px',
-                lineHeight: '19px',
-                color: 'var(--color-on-surface-variant, #414944)',
-                maxWidth: '300px',
-              }}
-            >
-              Connect with our master builders to review spatial requirements, homesite zoning, and design concepts.
-            </Text>
-            <Button
-              variant="primary"
-              fullWidth
-              onPress={() => navigate('/contact')}
-              icon={<Calendar size={18} />}
-            >
-              Request a Free Consultation
-            </Button>
-          </div>
-        </section>
       </main>
 
       {/* In-Frame Lightbox Modal (Strict Containment: Positioned absolute inside the screen container) */}

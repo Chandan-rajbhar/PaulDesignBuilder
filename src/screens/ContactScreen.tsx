@@ -120,62 +120,6 @@ export const ContactScreen: React.FC = () => {
         overflow: 'hidden',
       }}
     >
-      {/* Top Header */}
-      <header
-        style={{
-          position: 'sticky',
-          top: 0,
-          left: 0,
-          right: 0,
-          height: '56px',
-          paddingLeft: '16px',
-          paddingRight: '16px',
-          backgroundColor: 'rgba(248, 249, 255, 0.95)',
-          backdropFilter: 'blur(16px)',
-          WebkitBackdropFilter: 'blur(16px)',
-          borderBottom: '1px solid var(--color-border-delicate, #e2e0d8)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          zIndex: 30,
-          flexShrink: 0,
-        }}
-      >
-        <Text
-          as="h1"
-          style={{
-            fontFamily: 'var(--font-display)',
-            fontSize: '18px',
-            fontWeight: 600,
-            color: 'var(--color-on-surface, #131c28)',
-          }}
-        >
-          Contact & Consultation
-        </Text>
-        {brandConfig.phone && (
-          <a
-            href={`tel:${brandConfig.phoneRaw || brandConfig.phone}`}
-            aria-label="Direct phone link"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '6px',
-              padding: '6px 12px',
-              borderRadius: '9999px',
-              backgroundColor: 'var(--color-surface-container-low, #eff4ff)',
-              color: 'var(--color-primary, #3F6B5A)',
-              fontSize: '12px',
-              fontWeight: 600,
-              textDecoration: 'none',
-              border: '1px solid var(--color-border-delicate, #e2e0d8)',
-            }}
-          >
-            <PhoneCall size={14} />
-            <span>Call Us</span>
-          </a>
-        )}
-      </header>
-
       {/* Main Scroll Content */}
       <main
         style={{
@@ -183,7 +127,7 @@ export const ContactScreen: React.FC = () => {
           overflowY: 'auto',
           WebkitOverflowScrolling: 'touch',
           paddingTop: '16px',
-          paddingBottom: 'calc(var(--tab-bar-height, 68px) + var(--safe-bottom, 24px) + 32px)',
+          paddingBottom: 'calc(var(--tab-bar-height, 68px) + 16px)',
           display: 'flex',
           flexDirection: 'column',
           gap: '24px',

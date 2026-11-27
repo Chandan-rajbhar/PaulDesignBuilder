@@ -86,6 +86,6 @@
 
   /* Dynamic Safe Area Variables */
   --safe-top: 0px;
-  --safe-bottom: 24px;
+  --safe-bottom: 0px;
   --tab-bar-height: 68px;
 }

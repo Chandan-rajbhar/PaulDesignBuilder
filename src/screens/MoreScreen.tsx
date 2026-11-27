@@ -1,11 +1,12 @@
 import React from 'react';
-import { Text } from '../components/rn';
+import { Text, Pressable } from '../components/rn';
 import { useNavigate } from 'react-router-dom';
 import { useDocumentHead } from '../hooks/useDocumentHead';
 import { brandConfig } from '../config/brand';
 import { ListItem } from '../components/ui';
 import {
-  Compass,
+  User,
+  LogOut,
   Building2,
   Users,
   HelpCircle,
@@ -14,6 +15,7 @@ import {
   Mail,
   PhoneCall,
   CheckCircle,
+  ChevronRight,
 } from 'lucide-react';
 
 export const MoreScreen: React.FC = () => {
@@ -37,54 +39,6 @@ export const MoreScreen: React.FC = () => {
         overflow: 'hidden',
       }}
     >
-      {/* Top Header Bar */}
-      <header
-        style={{
-          position: 'sticky',
-          top: 0,
-          left: 0,
-          right: 0,
-          height: '56px',
-          paddingLeft: '16px',
-          paddingRight: '16px',
-          backgroundColor: 'rgba(248, 249, 255, 0.95)',
-          backdropFilter: 'blur(16px)',
-          WebkitBackdropFilter: 'blur(16px)',
-          borderBottom: '1px solid var(--color-border-delicate, #e2e0d8)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          zIndex: 30,
-          flexShrink: 0,
-        }}
-      >
-        <Text
-          as="h1"
-          style={{
-            fontFamily: 'var(--font-display)',
-            fontSize: '18px',
-            fontWeight: 600,
-            color: 'var(--color-on-surface, #131c28)',
-          }}
-        >
-          More Menu
-        </Text>
-        <div
-          style={{
-            width: '32px',
-            height: '32px',
-            borderRadius: '50%',
-            backgroundColor: 'var(--color-primary, #3F6B5A)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            color: '#ffffff',
-          }}
-        >
-          <Compass size={18} />
-        </div>
-      </header>
-
       {/* Main Scroll Content */}
       <main
         style={{
@@ -92,13 +46,13 @@ export const MoreScreen: React.FC = () => {
           overflowY: 'auto',
           WebkitOverflowScrolling: 'touch',
           paddingTop: '16px',
-          paddingBottom: 'calc(var(--tab-bar-height, 68px) + var(--safe-bottom, 24px) + 32px)',
+          paddingBottom: 'calc(var(--tab-bar-height, 68px) + 16px)',
           display: 'flex',
           flexDirection: 'column',
           gap: '20px',
         }}
       >
-        {/* 1. Builder Profile Card */}
+        {/* 1. User Profile Card */}
         <section style={{ padding: '0 16px' }}>
           <div
             style={{
@@ -108,75 +62,162 @@ export const MoreScreen: React.FC = () => {
               boxShadow: 'var(--shadow-sm)',
               padding: '16px',
               display: 'flex',
-              alignItems: 'flex-start',
+              flexDirection: 'column',
               gap: '14px',
             }}
           >
-            <div
-              style={{
-                width: '52px',
-                height: '52px',
-                borderRadius: '12px',
-                backgroundColor: 'var(--color-primary, #3F6B5A)',
+            {/* Profile Info Row - Clickable to open Profile */}
+            <Pressable
+              onPress={() => navigate('/profile')}
+              accessibilityRole="button"
+              accessibilityLabel="Open client profile"
+              style={({ pressed }) => ({
                 display: 'flex',
+                flexDirection: 'row',
                 alignItems: 'center',
-                justifyContent: 'center',
-                color: '#ffffff',
-                flexShrink: 0,
-                boxShadow: 'var(--shadow-sm)',
-              }}
+                gap: '14px',
+                cursor: 'pointer',
+                opacity: pressed ? 0.85 : 1,
+                transition: 'opacity 0.15s ease',
+              })}
             >
-              <Compass size={28} />
-            </div>
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                <Text
-                  as="h2"
-                  style={{
-                    fontFamily: 'var(--font-display)',
-                    fontSize: '18px',
-                    fontWeight: 600,
-                    color: 'var(--color-on-surface, #131c28)',
-                  }}
-                >
-                  {brandConfig.name}
-                </Text>
-                <CheckCircle size={16} color="var(--color-primary, #3F6B5A)" />
-              </div>
-              <Text
-                style={{
-                  fontFamily: 'var(--font-sans)',
-                  fontSize: '12px',
-                  color: 'var(--color-on-surface-variant, #414944)',
-                  marginTop: '1px',
-                }}
-              >
-                {brandConfig.shortTagline}
-              </Text>
+              {/* User Avatar */}
               <div
                 style={{
-                  display: 'inline-flex',
+                  width: '52px',
+                  height: '52px',
+                  borderRadius: '50%',
+                  backgroundColor: 'var(--color-primary, #3F6B5A)',
+                  display: 'flex',
                   alignItems: 'center',
-                  gap: '6px',
-                  padding: '3px 9px',
-                  borderRadius: '9999px',
-                  backgroundColor: 'var(--color-surface-container-low, #eff4ff)',
-                  color: 'var(--color-primary, #3F6B5A)',
-                  fontSize: '11px',
-                  fontWeight: 600,
-                  marginTop: '8px',
+                  justifyContent: 'center',
+                  color: '#ffffff',
+                  flexShrink: 0,
+                  boxShadow: 'var(--shadow-sm)',
                 }}
               >
-                <span
-                  style={{
-                    width: '6px',
-                    height: '6px',
-                    borderRadius: '50%',
-                    backgroundColor: 'var(--color-primary, #3F6B5A)',
-                  }}
-                />
-                <span>Consultations Open</span>
+                <User size={26} />
               </div>
+
+              {/* User Name & Details */}
+              <div style={{ flex: 1, minWidth: 0 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                  <Text
+                    as="h2"
+                    style={{
+                      fontFamily: 'var(--font-display)',
+                      fontSize: '17px',
+                      fontWeight: 600,
+                      color: 'var(--color-on-surface, #131c28)',
+                    }}
+                  >
+                    Alexander Wright
+                  </Text>
+                  <CheckCircle size={15} color="var(--color-primary, #3F6B5A)" />
+                </div>
+                <Text
+                  style={{
+                    fontFamily: 'var(--font-sans)',
+                    fontSize: '12px',
+                    color: 'var(--color-on-surface-variant, #414944)',
+                    marginTop: '2px',
+                  }}
+                >
+                  client@pauldesignbuilders.com
+                </Text>
+                <div
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '5px',
+                    padding: '2px 8px',
+                    borderRadius: '9999px',
+                    backgroundColor: 'var(--color-surface-container-low, #eff4ff)',
+                    color: 'var(--color-primary, #3F6B5A)',
+                    fontSize: '10.5px',
+                    fontWeight: 600,
+                    marginTop: '6px',
+                  }}
+                >
+                  <span
+                    style={{
+                      width: '6px',
+                      height: '6px',
+                      borderRadius: '50%',
+                      backgroundColor: 'var(--color-primary, #3F6B5A)',
+                    }}
+                  />
+                  <span>Active Client Portal</span>
+                </div>
+              </div>
+
+              <ChevronRight size={18} color="var(--color-outline, #717974)" />
+            </Pressable>
+
+            {/* Card Action Row with View Profile and Logout Button */}
+            <div
+              style={{
+                borderTop: '1px solid var(--color-border-delicate, #e2e0d8)',
+                paddingTop: '12px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+              }}
+            >
+              <Pressable
+                onPress={() => navigate('/profile')}
+                accessibilityRole="button"
+                accessibilityLabel="View full profile"
+                style={({ hovered }) => ({
+                  cursor: 'pointer',
+                  color: hovered ? 'var(--color-primary-dark, #265343)' : 'var(--color-primary, #3F6B5A)',
+                })}
+              >
+                <Text
+                  style={{
+                    fontFamily: 'var(--font-sans)',
+                    fontSize: '12px',
+                    fontWeight: 600,
+                    color: 'inherit',
+                  }}
+                >
+                  View Profile →
+                </Text>
+              </Pressable>
+
+              <Pressable
+                onPress={() => {
+                  navigate('/');
+                }}
+                accessibilityRole="button"
+                accessibilityLabel="Log out of account"
+                style={({ pressed, hovered }) => ({
+                  display: 'inline-flex',
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: '6px',
+                  padding: '6px 12px',
+                  borderRadius: '8px',
+                  backgroundColor: hovered ? '#fef2f2' : 'var(--color-surface-container-low, #eff4ff)',
+                  color: hovered ? '#dc2626' : 'var(--color-on-surface-variant, #414944)',
+                  border: hovered ? '1px solid #fecaca' : '1px solid var(--color-border-delicate, #e2e0d8)',
+                  cursor: 'pointer',
+                  transform: pressed ? 'scale(0.96)' : 'none',
+                  transition: 'all 0.15s ease',
+                })}
+              >
+                <LogOut size={14} color="inherit" />
+                <Text
+                  style={{
+                    fontFamily: 'var(--font-sans)',
+                    fontSize: '12px',
+                    fontWeight: 600,
+                    color: 'inherit',
+                  }}
+                >
+                  Log Out
+                </Text>
+              </Pressable>
             </div>
           </div>
         </section>
@@ -216,7 +257,7 @@ export const MoreScreen: React.FC = () => {
             <ListItem
               icon={<Users size={20} />}
               title="Meet the Team"
-              onPress={() => navigate('/about#team')}
+              onPress={() => navigate('/team')}
             />
             <div style={{ height: '1px', backgroundColor: 'var(--color-border-delicate, #e2e0d8)' }} />
             <ListItem
